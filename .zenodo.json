@@ -1,0 +1,26 @@
+{
+  "title": "Multi-Ancestry Drug-Target Mendelian Randomisation and 83-Subpopulation GenomeIndia Translational Audit of Incretin, Inflammatory/JAK-STAT, and Hepatic/MASLD Targets",
+  "upload_type": "software",
+  "description": "Reproducible R and Python pipeline, preprocessed GRCh38 cis-window summary statistics, gnomAD v4 and VEP/LOFTEE annotations, and complete summary tables/figures for multi-ancestry drug-target Mendelian randomisation (GLP1R, GIPR, SLC5A2, IL6R, TYK2, JAK2, HSD17B13, PNPLA3, plus TMPRSS6/HFE/G6PD HbA1c erythrocytic sensitivity) and 83-subpopulation GenomeIndia translational auditing.",
+  "creators": [
+    {
+      "name": "Dutta, Atanu Kumar",
+      "affiliation": "Department of Biochemistry, All India Institute of Medical Sciences (AIIMS) Kalyani, West Bengal, India",
+      "orcid": "0000-0002-8413-3454"
+    }
+  ],
+  "keywords": [
+    "Mendelian Randomisation",
+    "Drug-target MR",
+    "GLP1R",
+    "IL6R",
+    "TYK2",
+    "PNPLA3",
+    "HSD17B13",
+    "MASLD",
+    "GenomeIndia",
+    "Wahlund effect"
+  ],
+  "license": "MIT",
+  "access_right": "open"
+}

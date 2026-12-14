@@ -1,0 +1,26 @@
+# Secrets & local credentials
+.env
+Synapse token.txt
+*.token
+.synapseConfig
+
+# Large third-party raw archives (>100 MB) & local reference panels
+9768GI_SummaryStats/
+MAF_83populations/
+data/ld_ref/
+data/study2/raw/
+data/study2/gnomad/raw/
+data/study2/genomeindia/raw/
+data/pan_ukbb/
+*.tar
+*.tgz
+*.part
+
+# OS & build caches
+__pycache__/
+*.pyc
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+Thumbs.db
