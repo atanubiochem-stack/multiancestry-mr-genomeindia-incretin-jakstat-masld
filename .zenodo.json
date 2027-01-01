@@ -1,0 +1,36 @@
+{
+  "title": "Multi-Ancestry Drug-Target Mendelian Randomisation and 83-Subpopulation GenomeIndia Translational Audit of Incretin, Hepatic, and Inflammatory Therapeutic Targets",
+  "upload_type": "software",
+  "version": "2.0.0",
+  "publication_date": "2027-01-01",
+  "description": "Reproducible R and Python pipeline (v2.0.0, updated post-Deep Review), preprocessed GRCh38 cis-window summary statistics, FinnGen R13 in-sample SuSiE credible-set extracts, Pan-UKBB EUR Hb/RDW/Reticulocyte erythrocytic screening extracts, MR-link-2 oligogenic sensitivity summaries, Kim et al. (2026) knockout benchmarks, and T2DGGI/DIAMANTE South Asian T2D MR replication outputs for GLP1R, GIPR, SLC5A2, PNPLA3, HSD17B13, IL6R, TYK2, JAK2 (+ TMPRSS6/HFE/G6PD controls). Raw DIAGRAM zips excluded per consortium terms.",
+  "creators": [
+    {
+      "name": "Mondal, Soumyajit",
+      "affiliation": "Department of Biochemistry, All India Institute of Medical Sciences (AIIMS) Kalyani, West Bengal, India",
+      "orcid": "0009-0005-4416-0924"
+    },
+    {
+      "name": "Dutta, Atanu Kumar",
+      "affiliation": "Department of Biochemistry, All India Institute of Medical Sciences (AIIMS) Kalyani, West Bengal, India",
+      "orcid": "0000-0002-8413-3454"
+    }
+  ],
+  "keywords": [
+    "Mendelian Randomisation",
+    "Drug-target MR",
+    "GLP1R",
+    "GIPR",
+    "SLC5A2",
+    "IL6R",
+    "TYK2",
+    "PNPLA3",
+    "HSD17B13",
+    "MASLD",
+    "MR-link-2",
+    "GenomeIndia",
+    "Wahlund effect"
+  ],
+  "license": "MIT",
+  "access_right": "open"
+}

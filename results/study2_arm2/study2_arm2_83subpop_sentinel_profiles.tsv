@@ -1,0 +1,582 @@
+gene	rsid	panel	note	pop_code	linguistic_group	pop_description	af	carriers_per_100k	expected_hom_per_100k
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	CAO.frq	Isolate / Other	African-Origin Admixed Outgroup (CAO.frq)	0.0	0.0	0.0
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	AA_EPL_1_01	Austroasiatic	Austroasiatic · Eastern Plateau (Tribal 01) (AA_EPL_1_01)	0.0	0.0	0.0
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	AA_EPL_1_02	Austroasiatic	Austroasiatic · Eastern Plateau (Tribal 02) (AA_EPL_1_02)	0.0	0.0	0.0
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	AA_EPL_1_03	Austroasiatic	Austroasiatic · Eastern Plateau (Tribal 03) (AA_EPL_1_03)	0.0	0.0	0.0
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	AA_EPL_1_04	Austroasiatic	Austroasiatic · Eastern Plateau (Tribal 04) (AA_EPL_1_04)	0.006024	1201.1711424	3.6288576
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	AA_NDN_1_01	Austroasiatic	Austroasiatic · North Deccan (Tribal 01) (AA_NDN_1_01)	0.0	0.0	0.0
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	AA_NER_1_01	Austroasiatic	Austroasiatic · North Eastern Range (Tribal 01) (AA_NER_1_01)	0.0	0.0	0.0
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	AA_SCH_1_01	Austroasiatic	Austroasiatic · S. Central Highlands (Tribal 01) (AA_SCH_1_01)	0.0	0.0	0.0
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	DR_ECP_2_01	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 01) (DR_ECP_2_01)	0.01786	3540.10204	31.897960000000005
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	DR_ECP_2_02	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 02) (DR_ECP_2_02)	0.01524	3024.7742399999997	23.22576
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	DR_ECP_2_03	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 03) (DR_ECP_2_03)	0.003378	674.4589116	1.1410884
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	DR_ECP_2_04	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 04) (DR_ECP_2_04)	0.01613	3199.98231	26.017689999999998
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	DR_ECP_2_05	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 05) (DR_ECP_2_05)	0.02907	5729.493509999999	84.50649
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	DR_ECP_2_06	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 06) (DR_ECP_2_06)	0.01212	2409.31056	14.689440000000001
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	DR_ECP_2_07	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 07) (DR_ECP_2_07)	0.007937	1581.1004031000002	6.299596899999999
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	DR_ECP_2_08	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 08) (DR_ECP_2_08)	0.01042	2073.1423600000003	10.857640000000002
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	DR_EGH_1_01	Dravidian	Dravidian · Eastern Ghats (Tribal 01) (DR_EGH_1_01)	0.0	0.0	0.0
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	DR_EGH_2_01	Dravidian	Dravidian · Eastern Ghats (Non-Tribal 01) (DR_EGH_2_01)	0.0	0.0	0.0
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	DR_EPL_1_01	Dravidian	Dravidian · Eastern Plateau (Tribal 01) (DR_EPL_1_01)	0.01471	2920.3615900000004	21.638410000000004
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	DR_EPL_1_02	Dravidian	Dravidian · Eastern Plateau (Tribal 02) (DR_EPL_1_02)	0.0	0.0	0.0
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	DR_EPL_1_03	Dravidian	Dravidian · Eastern Plateau (Tribal 03) (DR_EPL_1_03)	0.0	0.0	0.0
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	DR_NGH_1_01	Dravidian	Dravidian · Nilgiri Hills (Tribal 01) (DR_NGH_1_01)	0.0	0.0	0.0
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	DR_NGH_1_02	Dravidian	Dravidian · Nilgiri Hills (Tribal 02) (DR_NGH_1_02)	0.0	0.0	0.0
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	DR_SDN_2_01	Dravidian	Dravidian · South Deccan (Non-Tribal 01) (DR_SDN_2_01)	0.0	0.0	0.0
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	DR_SDN_2_02	Dravidian	Dravidian · South Deccan (Non-Tribal 02) (DR_SDN_2_02)	0.01553	3081.88191	24.11809
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	DR_SDN_2_03	Dravidian	Dravidian · South Deccan (Non-Tribal 03) (DR_SDN_2_03)	0.008475	1687.8174374999999	7.1825624999999995
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	DR_WCP_2_01	Dravidian	Dravidian · W. Coastal Plains (Non-Tribal 01) (DR_WCP_2_01)	0.006173	1230.7894070999998	3.8105928999999996
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	DR_WCP_2_02	Dravidian	Dravidian · W. Coastal Plains (Non-Tribal 02) (DR_WCP_2_02)	0.02778	5478.827159999999	77.17284
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	DR_WCP_2_03	Dravidian	Dravidian · W. Coastal Plains (Non-Tribal 03) (DR_WCP_2_03)	0.003012	601.4927855999999	0.9072144
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	DR_WGH_1_01	Dravidian	Dravidian · Western Ghats (Tribal 01) (DR_WGH_1_01)	0.0	0.0	0.0
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	DR_WGH_1_02	Dravidian	Dravidian · Western Ghats (Tribal 02) (DR_WGH_1_02)	0.0	0.0	0.0
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	IE_BPV_2_01	Indo-European	Indo-European · Brahmaputra Valley (Non-Tribal 01) (IE_BPV_2_01)	0.004386	875.2763004	1.9236996000000002
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	IE_CHR_1_01	Indo-European	Indo-European · Central Himalayas (Tribal 01) (IE_CHR_1_01)	0.0	0.0	0.0
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	IE_ECP_2_01	Indo-European	Indo-European · Eastern Coastal Plains (Non-Tribal 01) (IE_ECP_2_01)	0.0	0.0	0.0
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	IE_ECP_2_02	Indo-European	Indo-European · Eastern Coastal Plains (Non-Tribal 02) (IE_ECP_2_02)	0.01724	3418.278239999999	29.721759999999996
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	IE_EPL_1_01	Indo-European	Indo-European · Eastern Plateau (Tribal 01) (IE_EPL_1_01)	0.0	0.0	0.0
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	IE_EPL_2_01	Indo-European	Indo-European · Eastern Plateau (Non-Tribal 01) (IE_EPL_2_01)	0.02885	5686.767750000001	83.23225
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	IE_ERP_2_01	Indo-European	Indo-European · Eastern Riverine Plains (Non-Tribal 01) (IE_ERP_2_01)	0.005952	1186.8573696	3.5426304
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	IE_ERP_2_02	Indo-European	Indo-European · Eastern Riverine Plains (Non-Tribal 02) (IE_ERP_2_02)	0.01639	3251.1367899999996	26.863209999999995
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	IE_ERP_2_03	Indo-European	Indo-European · Eastern Riverine Plains (Non-Tribal 03) (IE_ERP_2_03)	0.0	0.0	0.0
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	IE_ERP_2_04	Indo-European	Indo-European · Eastern Riverine Plains (Non-Tribal 04) (IE_ERP_2_04)	0.009317	1854.7193511	8.680648900000001
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	IE_NCH_1_01	Indo-European	Indo-European · N. Central Highlands (Tribal 01) (IE_NCH_1_01)	0.006579	1311.4716758999998	4.3283241
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	IE_NCH_1_02	Indo-European	Indo-European · N. Central Highlands (Tribal 02) (IE_NCH_1_02)	0.007463	1487.0303631	5.5696369
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	IE_NCH_1_03	Indo-European	Indo-European · N. Central Highlands (Tribal 03) (IE_NCH_1_03)	0.006667	1328.9551110999998	4.4448889000000005
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	IE_NCH_2_01	Indo-European	Indo-European · N. Central Highlands (Non-Tribal 01) (IE_NCH_2_01)	0.01587	3148.8143099999998	25.185689999999994
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	IE_NDN_2_01	Indo-European	Indo-European · North Deccan (Non-Tribal 01) (IE_NDN_2_01)	0.01227	2438.9447099999998	15.05529
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	IE_NDN_2_02	Indo-European	Indo-European · North Deccan (Non-Tribal 02) (IE_NDN_2_02)	0.003067	612.4593510999999	0.9406488999999999
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	IE_NRP_2_01	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 01) (IE_NRP_2_01)	0.02134	4222.46044	45.53956000000001
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	IE_NRP_2_02	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 02) (IE_NRP_2_02)	0.00625	1246.09375	3.906250000000001
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	IE_NRP_2_03	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 03) (IE_NRP_2_03)	0.009494	1889.7863964000003	9.013603600000001
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	IE_NRP_2_04	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 04) (IE_NRP_2_04)	0.00625	1246.09375	3.906250000000001
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	IE_NRP_2_05	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 05) (IE_NRP_2_05)	0.02381	4705.308390000001	56.691610000000004
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	IE_NRP_2_06	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 06) (IE_NRP_2_06)	0.01553	3081.88191	24.11809
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	IE_NRP_2_07	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 07) (IE_NRP_2_07)	0.0	0.0	0.0
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	IE_NRP_2_08	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 08) (IE_NRP_2_08)	0.01911	3785.48079	36.519209999999994
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	IE_NRP_2_09	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 09) (IE_NRP_2_09)	0.008982	1788.3323675999998	8.0676324
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	IE_NRP_2_10	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 10) (IE_NRP_2_10)	0.02439	4818.512789999999	59.48720999999999
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	IE_NRP_2_11	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 11) (IE_NRP_2_11)	0.007732	1540.4216176	5.9783824
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	IE_NRP_2_12	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 12) (IE_NRP_2_12)	0.003247	648.3456991	1.0543008999999999
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	IE_NRP_2_13	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 13) (IE_NRP_2_13)	0.002646	528.4998684	0.7001316
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	IE_SCH_1_01	Indo-European	Indo-European · S. Central Highlands (Tribal 01) (IE_SCH_1_01)	0.006329	1261.7943759	4.0056241
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	IE_WCP_2_01	Indo-European	Indo-European · W. Coastal Plains (Non-Tribal 01) (IE_WCP_2_01)	0.02542	5019.38236	64.61764000000001
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	IE_WCP_2_02	Indo-European	Indo-European · W. Coastal Plains (Non-Tribal 02) (IE_WCP_2_02)	0.003125	624.0234375	0.9765625000000002
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	IE_WCP_2_03	Indo-European	Indo-European · W. Coastal Plains (Non-Tribal 03) (IE_WCP_2_03)	0.009259	1843.2270919000002	8.5729081
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	IE_WCP_2_04	Indo-European	Indo-European · W. Coastal Plains (Non-Tribal 04) (IE_WCP_2_04)	0.025	4937.5	62.500000000000014
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	IE_WCP_2_05	Indo-European	Indo-European · W. Coastal Plains (Non-Tribal 05) (IE_WCP_2_05)	0.007143	1423.4977551	5.1022449000000005
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	IE_WHR_1_01	Indo-European	Indo-European · Western Himalayas (Tribal 01) (IE_WHR_1_01)	0.0	0.0	0.0
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	IE_WHR_1_02	Indo-European	Indo-European · Western Himalayas (Tribal 02) (IE_WHR_1_02)	0.01493	2963.70951	22.290490000000002
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	IE_WHR_2_01	Indo-European	Indo-European · Western Himalayas (Non-Tribal 01) (IE_WHR_2_01)	0.02514	4964.79804	63.20195999999999
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	IE_WHR_2_02	Indo-European	Indo-European · Western Himalayas (Non-Tribal 02) (IE_WHR_2_02)	0.01235	2454.74775	15.25225
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	IE_WHR_2_03	Indo-European	Indo-European · Western Himalayas (Non-Tribal 03) (IE_WHR_2_03)	0.0137	2721.231	18.769000000000002
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	IE_WHR_2_04	Indo-European	Indo-European · Western Himalayas (Non-Tribal 04) (IE_WHR_2_04)	0.01748	3465.44496	30.555039999999995
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	IE_WHR_2_05	Indo-European	Indo-European · Western Himalayas (Non-Tribal 05) (IE_WHR_2_05)	0.007299	1454.4724599	5.327540099999999
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	IE_WPL_1_01	Indo-European	Indo-European · Western Plains (Tribal 01) (IE_WPL_1_01)	0.006329	1261.7943759	4.0056241
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	IE_WPL_2_01	Indo-European	Indo-European · Western Plains (Non-Tribal 01) (IE_WPL_2_01)	0.00885	1762.1677499999998	7.832250000000001
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	IE_WPL_2_02	Indo-European	Indo-European · Western Plains (Non-Tribal 02) (IE_WPL_2_02)	0.0	0.0	0.0
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	IE_WPL_2_03	Indo-European	Indo-European · Western Plains (Non-Tribal 03) (IE_WPL_2_03)	0.0202	3999.196	40.803999999999995
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	TB_BPV_1_01	Tibeto-Burman	Tibeto-Burman · Brahmaputra Valley (Tribal 01) (TB_BPV_1_01)	0.0	0.0	0.0
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	TB_BPV_1_02	Tibeto-Burman	Tibeto-Burman · Brahmaputra Valley (Tribal 02) (TB_BPV_1_02)	0.0	0.0	0.0
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	TB_NER_1_01	Tibeto-Burman	Tibeto-Burman · North Eastern Range (Tribal 01) (TB_NER_1_01)	0.0	0.0	0.0
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	TB_NER_2_01	Tibeto-Burman	Tibeto-Burman · North Eastern Range (Non-Tribal 01) (TB_NER_2_01)	0.0	0.0	0.0
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	TB_WHR_1_01	Tibeto-Burman	Tibeto-Burman · Western Himalayas (Tribal 01) (TB_WHR_1_01)	0.01316	2614.6814400000003	17.31856
+TYK2	rs34536443	target	p.Pro1104Ala (TB risk)	TB_WHR_1_02	Tibeto-Burman	Tibeto-Burman · Western Himalayas (Tribal 02) (TB_WHR_1_02)	0.0	0.0	0.0
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	CAO.frq	Isolate / Other	African-Origin Admixed Outgroup (CAO.frq)	0.06	11639.999999999998	360.0
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	AA_EPL_1_01	Austroasiatic	Austroasiatic · Eastern Plateau (Tribal 01) (AA_EPL_1_01)	0.1722	31474.715999999997	2965.2839999999997
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	AA_EPL_1_02	Austroasiatic	Austroasiatic · Eastern Plateau (Tribal 02) (AA_EPL_1_02)	0.1167	21978.110999999997	1361.889
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	AA_EPL_1_03	Austroasiatic	Austroasiatic · Eastern Plateau (Tribal 03) (AA_EPL_1_03)	0.1739	31755.879000000004	3024.121
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	AA_EPL_1_04	Austroasiatic	Austroasiatic · Eastern Plateau (Tribal 04) (AA_EPL_1_04)	0.1325	24744.375	1755.6250000000002
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	AA_NDN_1_01	Austroasiatic	Austroasiatic · North Deccan (Tribal 01) (AA_NDN_1_01)	0.14	26040.000000000004	1960.0000000000002
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	AA_NER_1_01	Austroasiatic	Austroasiatic · North Eastern Range (Tribal 01) (AA_NER_1_01)	0.1986	35775.804	3944.196
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	AA_SCH_1_01	Austroasiatic	Austroasiatic · S. Central Highlands (Tribal 01) (AA_SCH_1_01)	0.2154	38440.284	4639.716
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	DR_ECP_2_01	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 01) (DR_ECP_2_01)	0.2232	39658.176	4981.8240000000005
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	DR_ECP_2_02	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 02) (DR_ECP_2_02)	0.3232	54194.17600000001	10445.823999999999
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	DR_ECP_2_03	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 03) (DR_ECP_2_03)	0.3209	53882.319	10297.681000000002
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	DR_ECP_2_04	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 04) (DR_ECP_2_04)	0.2823	48490.670999999995	7969.329
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	DR_ECP_2_05	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 05) (DR_ECP_2_05)	0.3547	58358.791	12581.209
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	DR_ECP_2_06	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 06) (DR_ECP_2_06)	0.2212	39347.056	4892.944
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	DR_ECP_2_07	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 07) (DR_ECP_2_07)	0.2778	47842.71599999999	7717.284
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	DR_ECP_2_08	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 08) (DR_ECP_2_08)	0.2604	45299.184	6780.816000000001
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	DR_EGH_1_01	Dravidian	Dravidian · Eastern Ghats (Tribal 01) (DR_EGH_1_01)	0.1912	34584.256	3655.744
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	DR_EGH_2_01	Dravidian	Dravidian · Eastern Ghats (Non-Tribal 01) (DR_EGH_2_01)	0.317	53351.100000000006	10048.900000000001
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	DR_EPL_1_01	Dravidian	Dravidian · Eastern Plateau (Tribal 01) (DR_EPL_1_01)	0.1912	34584.256	3655.744
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	DR_EPL_1_02	Dravidian	Dravidian · Eastern Plateau (Tribal 02) (DR_EPL_1_02)	0.122	22911.600000000002	1488.3999999999999
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	DR_EPL_1_03	Dravidian	Dravidian · Eastern Plateau (Tribal 03) (DR_EPL_1_03)	0.1899	34373.799000000006	3606.2010000000005
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	DR_NGH_1_01	Dravidian	Dravidian · Nilgiri Hills (Tribal 01) (DR_NGH_1_01)	0.2703	46753.791	7306.209
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	DR_NGH_1_02	Dravidian	Dravidian · Nilgiri Hills (Tribal 02) (DR_NGH_1_02)	0.06757	13057.429510000002	456.5704900000001
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	DR_SDN_2_01	Dravidian	Dravidian · South Deccan (Non-Tribal 01) (DR_SDN_2_01)	0.2031	36495.039	4124.961
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	DR_SDN_2_02	Dravidian	Dravidian · South Deccan (Non-Tribal 02) (DR_SDN_2_02)	0.3509	57866.91900000001	12313.081
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	DR_SDN_2_03	Dravidian	Dravidian · South Deccan (Non-Tribal 03) (DR_SDN_2_03)	0.3305	55176.975000000006	10923.025000000001
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	DR_WCP_2_01	Dravidian	Dravidian · W. Coastal Plains (Non-Tribal 01) (DR_WCP_2_01)	0.3395	56373.97500000001	11526.025000000001
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	DR_WCP_2_02	Dravidian	Dravidian · W. Coastal Plains (Non-Tribal 02) (DR_WCP_2_02)	0.3364	55963.503999999986	11316.495999999997
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	DR_WCP_2_03	Dravidian	Dravidian · W. Coastal Plains (Non-Tribal 03) (DR_WCP_2_03)	0.2741	47306.919	7513.081000000001
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	DR_WGH_1_01	Dravidian	Dravidian · Western Ghats (Tribal 01) (DR_WGH_1_01)	0.2159	38518.719000000005	4661.281000000001
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	DR_WGH_1_02	Dravidian	Dravidian · Western Ghats (Tribal 02) (DR_WGH_1_02)	0.2703	46753.791	7306.209
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	IE_BPV_2_01	Indo-European	Indo-European · Brahmaputra Valley (Non-Tribal 01) (IE_BPV_2_01)	0.193	34875.100000000006	3724.9000000000005
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	IE_CHR_1_01	Indo-European	Indo-European · Central Himalayas (Tribal 01) (IE_CHR_1_01)	0.217	38691.1	4708.9
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	IE_ECP_2_01	Indo-European	Indo-European · Eastern Coastal Plains (Non-Tribal 01) (IE_ECP_2_01)	0.266	46124.4	7075.600000000001
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	IE_ECP_2_02	Indo-European	Indo-European · Eastern Coastal Plains (Non-Tribal 02) (IE_ECP_2_02)	0.2672	46300.416	7139.584
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	IE_EPL_1_01	Indo-European	Indo-European · Eastern Plateau (Tribal 01) (IE_EPL_1_01)	0.2091	37447.719	4372.281
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	IE_EPL_2_01	Indo-European	Indo-European · Eastern Plateau (Non-Tribal 01) (IE_EPL_2_01)	0.1859	33724.119	3455.8810000000003
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	IE_ERP_2_01	Indo-European	Indo-European · Eastern Riverine Plains (Non-Tribal 01) (IE_ERP_2_01)	0.2738	47263.356	7496.643999999999
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	IE_ERP_2_02	Indo-European	Indo-European · Eastern Riverine Plains (Non-Tribal 02) (IE_ERP_2_02)	0.2951	50311.598999999995	8708.401
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	IE_ERP_2_03	Indo-European	Indo-European · Eastern Riverine Plains (Non-Tribal 03) (IE_ERP_2_03)	0.3113	52569.23100000001	9690.769000000002
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	IE_ERP_2_04	Indo-European	Indo-European · Eastern Riverine Plains (Non-Tribal 04) (IE_ERP_2_04)	0.3354	55830.683999999994	11249.315999999999
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	IE_NCH_1_01	Indo-European	Indo-European · N. Central Highlands (Tribal 01) (IE_NCH_1_01)	0.1579	29086.759000000002	2493.2410000000004
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	IE_NCH_1_02	Indo-European	Indo-European · N. Central Highlands (Tribal 02) (IE_NCH_1_02)	0.1716	31375.344000000005	2944.656
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	IE_NCH_1_03	Indo-European	Indo-European · N. Central Highlands (Tribal 03) (IE_NCH_1_03)	0.09333	17794.951109999998	871.0488899999999
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	IE_NCH_2_01	Indo-European	Indo-European · N. Central Highlands (Non-Tribal 01) (IE_NCH_2_01)	0.2659	46109.719000000005	7070.281000000002
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	IE_NDN_2_01	Indo-European	Indo-European · North Deccan (Non-Tribal 01) (IE_NDN_2_01)	0.3282	54868.476	10771.524
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	IE_NDN_2_02	Indo-European	Indo-European · North Deccan (Non-Tribal 02) (IE_NDN_2_02)	0.3282	54868.476	10771.524
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	IE_NRP_2_01	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 01) (IE_NRP_2_01)	0.2317	40971.51099999999	5368.489
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	IE_NRP_2_02	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 02) (IE_NRP_2_02)	0.3031	51433.039000000004	9186.961
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	IE_NRP_2_03	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 03) (IE_NRP_2_03)	0.2785	47943.77500000001	7756.225000000001
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	IE_NRP_2_04	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 04) (IE_NRP_2_04)	0.2875	49234.375	8265.624999999998
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	IE_NRP_2_05	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 05) (IE_NRP_2_05)	0.4014	64167.804	16112.195999999998
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	IE_NRP_2_06	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 06) (IE_NRP_2_06)	0.2453	43042.791000000005	6017.209
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	IE_NRP_2_07	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 07) (IE_NRP_2_07)	0.3019	51265.638999999996	9114.361
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	IE_NRP_2_08	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 08) (IE_NRP_2_08)	0.3535	58203.775	12496.224999999999
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	IE_NRP_2_09	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 09) (IE_NRP_2_09)	0.2186	38941.404	4778.596
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	IE_NRP_2_10	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 10) (IE_NRP_2_10)	0.3018	51251.676	9108.324
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	IE_NRP_2_11	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 11) (IE_NRP_2_11)	0.3161	53228.079	9991.921
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	IE_NRP_2_12	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 12) (IE_NRP_2_12)	0.2403	42285.59100000001	5774.409000000001
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	IE_NRP_2_13	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 13) (IE_NRP_2_13)	0.3254	54491.484000000004	10588.516000000001
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	IE_SCH_1_01	Indo-European	Indo-European · S. Central Highlands (Tribal 01) (IE_SCH_1_01)	0.2405	42315.975	5784.025
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	IE_WCP_2_01	Indo-European	Indo-European · W. Coastal Plains (Non-Tribal 01) (IE_WCP_2_01)	0.2797	48116.791000000005	7823.209000000001
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	IE_WCP_2_02	Indo-European	Indo-European · W. Coastal Plains (Non-Tribal 02) (IE_WCP_2_02)	0.2312	40894.656	5345.344
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	IE_WCP_2_03	Indo-European	Indo-European · W. Coastal Plains (Non-Tribal 03) (IE_WCP_2_03)	0.3611	59180.67899999999	13039.320999999998
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	IE_WCP_2_04	Indo-European	Indo-European · W. Coastal Plains (Non-Tribal 04) (IE_WCP_2_04)	0.2786	47958.204000000005	7761.796000000001
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	IE_WCP_2_05	Indo-European	Indo-European · W. Coastal Plains (Non-Tribal 05) (IE_WCP_2_05)	0.2857	48977.551	8162.4490000000005
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	IE_WHR_1_01	Indo-European	Indo-European · Western Himalayas (Tribal 01) (IE_WHR_1_01)	0.2133	38110.310999999994	4549.688999999999
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	IE_WHR_1_02	Indo-European	Indo-European · Western Himalayas (Tribal 02) (IE_WHR_1_02)	0.3209	53882.319	10297.681000000002
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	IE_WHR_2_01	Indo-European	Indo-European · Western Himalayas (Non-Tribal 01) (IE_WHR_2_01)	0.3352	55804.096000000005	11235.903999999999
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	IE_WHR_2_02	Indo-European	Indo-European · Western Himalayas (Non-Tribal 02) (IE_WHR_2_02)	0.358	58783.600000000006	12816.4
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	IE_WHR_2_03	Indo-European	Indo-European · Western Himalayas (Non-Tribal 03) (IE_WHR_2_03)	0.2192	39035.136000000006	4804.8640000000005
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	IE_WHR_2_04	Indo-European	Indo-European · Western Himalayas (Non-Tribal 04) (IE_WHR_2_04)	0.3531	58152.03900000001	12467.961000000003
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	IE_WHR_2_05	Indo-European	Indo-European · Western Himalayas (Non-Tribal 05) (IE_WHR_2_05)	0.3102	52417.59599999999	9622.403999999999
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	IE_WPL_1_01	Indo-European	Indo-European · Western Plains (Tribal 01) (IE_WPL_1_01)	0.3228	54140.016	10419.983999999999
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	IE_WPL_2_01	Indo-European	Indo-European · Western Plains (Non-Tribal 01) (IE_WPL_2_01)	0.2876	49248.624	8271.376000000002
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	IE_WPL_2_02	Indo-European	Indo-European · Western Plains (Non-Tribal 02) (IE_WPL_2_02)	0.1694	31010.363999999994	2869.6359999999995
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	IE_WPL_2_03	Indo-European	Indo-European · Western Plains (Non-Tribal 03) (IE_WPL_2_03)	0.2626	45624.124	6895.875999999999
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	TB_BPV_1_01	Tibeto-Burman	Tibeto-Burman · Brahmaputra Valley (Tribal 01) (TB_BPV_1_01)	0.1389	25850.679	1929.321
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	TB_BPV_1_02	Tibeto-Burman	Tibeto-Burman · Brahmaputra Valley (Tribal 02) (TB_BPV_1_02)	0.1553	28648.190999999995	2411.8089999999997
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	TB_NER_1_01	Tibeto-Burman	Tibeto-Burman · North Eastern Range (Tribal 01) (TB_NER_1_01)	0.1053	19951.191000000003	1108.8090000000002
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	TB_NER_2_01	Tibeto-Burman	Tibeto-Burman · North Eastern Range (Non-Tribal 01) (TB_NER_2_01)	0.1804	32825.584	3254.416
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	TB_WHR_1_01	Tibeto-Burman	Tibeto-Burman · Western Himalayas (Tribal 01) (TB_WHR_1_01)	0.3158	53187.036	9972.964000000002
+IL6R	rs2228145	target	p.Asp358Ala (sIL-6R)	TB_WHR_1_02	Tibeto-Burman	Tibeto-Burman · Western Himalayas (Tribal 02) (TB_WHR_1_02)	0.3839	62042.079000000005	14737.921
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	CAO.frq	Isolate / Other	African-Origin Admixed Outgroup (CAO.frq)	0.08	15359.999999999998	640.0
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	AA_EPL_1_01	Austroasiatic	Austroasiatic · Eastern Plateau (Tribal 01) (AA_EPL_1_01)	0.07778	14951.027160000001	604.97284
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	AA_EPL_1_02	Austroasiatic	Austroasiatic · Eastern Plateau (Tribal 02) (AA_EPL_1_02)	0.008333	1659.6561111	6.943888900000001
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	AA_EPL_1_03	Austroasiatic	Austroasiatic · Eastern Plateau (Tribal 03) (AA_EPL_1_03)	0.03804	7463.295840000001	144.70415999999997
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	AA_EPL_1_04	Austroasiatic	Austroasiatic · Eastern Plateau (Tribal 04) (AA_EPL_1_04)	0.02108	4171.56336	44.436640000000004
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	AA_NDN_1_01	Austroasiatic	Austroasiatic · North Deccan (Tribal 01) (AA_NDN_1_01)	0.02	3959.9999999999995	40.0
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	AA_NER_1_01	Austroasiatic	Austroasiatic · North Eastern Range (Tribal 01) (AA_NER_1_01)	0.03425	6732.69375	117.30625000000003
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	AA_SCH_1_01	Austroasiatic	Austroasiatic · S. Central Highlands (Tribal 01) (AA_SCH_1_01)	0.01538	3052.34556	23.654439999999997
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	DR_ECP_2_01	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 01) (DR_ECP_2_01)	0.05357	10427.02551	286.97449
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	DR_ECP_2_02	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 02) (DR_ECP_2_02)	0.1524	28157.424	2322.576
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	DR_ECP_2_03	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 03) (DR_ECP_2_03)	0.06419	12425.96439	412.03561
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	DR_ECP_2_04	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 04) (DR_ECP_2_04)	0.1089	20594.079	1185.9209999999998
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	DR_ECP_2_05	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 05) (DR_ECP_2_05)	0.1453	26948.791000000005	2111.2090000000003
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	DR_ECP_2_06	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 06) (DR_ECP_2_06)	0.1515	28004.774999999998	2295.225
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	DR_ECP_2_07	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 07) (DR_ECP_2_07)	0.0873	16697.871	762.129
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	DR_ECP_2_08	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 08) (DR_ECP_2_08)	0.1701	31126.599	2893.401
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	DR_EGH_1_01	Dravidian	Dravidian · Eastern Ghats (Tribal 01) (DR_EGH_1_01)	0.07353	14165.33391	540.6660899999999
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	DR_EGH_2_01	Dravidian	Dravidian · Eastern Ghats (Non-Tribal 01) (DR_EGH_2_01)	0.07589	14602.07079	575.92921
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	DR_EPL_1_01	Dravidian	Dravidian · Eastern Plateau (Tribal 01) (DR_EPL_1_01)	0.06618	12798.020760000001	437.97924000000006
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	DR_EPL_1_02	Dravidian	Dravidian · Eastern Plateau (Tribal 02) (DR_EPL_1_02)	0.03659	7184.117189999999	133.88280999999998
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	DR_EPL_1_03	Dravidian	Dravidian · Eastern Plateau (Tribal 03) (DR_EPL_1_03)	0.01899	3761.93799	36.06201
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	DR_NGH_1_01	Dravidian	Dravidian · Nilgiri Hills (Tribal 01) (DR_NGH_1_01)	0.2095	37510.975	4389.025
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	DR_NGH_1_02	Dravidian	Dravidian · Nilgiri Hills (Tribal 02) (DR_NGH_1_02)	0.07432	14311.653760000001	552.34624
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	DR_SDN_2_01	Dravidian	Dravidian · South Deccan (Non-Tribal 01) (DR_SDN_2_01)	0.0625	12109.375	390.625
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	DR_SDN_2_02	Dravidian	Dravidian · South Deccan (Non-Tribal 02) (DR_SDN_2_02)	0.1366	25454.043999999998	1865.956
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	DR_SDN_2_03	Dravidian	Dravidian · South Deccan (Non-Tribal 03) (DR_SDN_2_03)	0.08475	16231.74375	718.25625
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	DR_WCP_2_01	Dravidian	Dravidian · W. Coastal Plains (Non-Tribal 01) (DR_WCP_2_01)	0.1173	22084.071000000004	1375.929
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	DR_WCP_2_02	Dravidian	Dravidian · W. Coastal Plains (Non-Tribal 02) (DR_WCP_2_02)	0.1235	23174.775	1525.225
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	DR_WCP_2_03	Dravidian	Dravidian · W. Coastal Plains (Non-Tribal 03) (DR_WCP_2_03)	0.1536	28360.703999999998	2359.296
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	DR_WGH_1_01	Dravidian	Dravidian · Western Ghats (Tribal 01) (DR_WGH_1_01)	0.2159	38518.719000000005	4661.281000000001
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	DR_WGH_1_02	Dravidian	Dravidian · Western Ghats (Tribal 02) (DR_WGH_1_02)	0.06757	13057.429510000002	456.5704900000001
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	IE_BPV_2_01	Indo-European	Indo-European · Brahmaputra Valley (Non-Tribal 01) (IE_BPV_2_01)	0.07018	13543.476760000001	492.5232400000001
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	IE_CHR_1_01	Indo-European	Indo-European · Central Himalayas (Tribal 01) (IE_CHR_1_01)	0.03774	7405.56924	142.43076000000002
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	IE_ECP_2_01	Indo-European	Indo-European · Eastern Coastal Plains (Non-Tribal 01) (IE_ECP_2_01)	0.1277	23909.271	1630.7290000000003
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	IE_ECP_2_02	Indo-European	Indo-European · Eastern Coastal Plains (Non-Tribal 02) (IE_ECP_2_02)	0.1466	27170.844	2149.1560000000004
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	IE_EPL_1_01	Indo-European	Indo-European · Eastern Plateau (Tribal 01) (IE_EPL_1_01)	0.02727	5379.63471	74.36528999999999
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	IE_EPL_2_01	Indo-European	Indo-European · Eastern Plateau (Non-Tribal 01) (IE_EPL_2_01)	0.1058	20040.636000000002	1119.364
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	IE_ERP_2_01	Indo-European	Indo-European · Eastern Riverine Plains (Non-Tribal 01) (IE_ERP_2_01)	0.1399	26022.798999999995	1957.2009999999998
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	IE_ERP_2_02	Indo-European	Indo-European · Eastern Riverine Plains (Non-Tribal 02) (IE_ERP_2_02)	0.1339	24987.078999999998	1792.9209999999998
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	IE_ERP_2_03	Indo-European	Indo-European · Eastern Riverine Plains (Non-Tribal 03) (IE_ERP_2_03)	0.1093	20665.351000000002	1194.649
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	IE_ERP_2_04	Indo-European	Indo-European · Eastern Riverine Plains (Non-Tribal 04) (IE_ERP_2_04)	0.1273	23839.471	1620.529
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	IE_NCH_1_01	Indo-European	Indo-European · N. Central Highlands (Tribal 01) (IE_NCH_1_01)	0.06579	12725.16759	432.83241000000004
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	IE_NCH_1_02	Indo-European	Indo-European · N. Central Highlands (Tribal 02) (IE_NCH_1_02)	0.1194	22454.364	1425.6360000000002
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	IE_NCH_1_03	Indo-European	Indo-European · N. Central Highlands (Tribal 03) (IE_NCH_1_03)	0.07333	14128.271110000001	537.7288900000001
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	IE_NCH_2_01	Indo-European	Indo-European · N. Central Highlands (Non-Tribal 01) (IE_NCH_2_01)	0.131	24483.9	1716.1000000000004
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	IE_NDN_2_01	Indo-European	Indo-European · North Deccan (Non-Tribal 01) (IE_NDN_2_01)	0.138	25695.600000000002	1904.4
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	IE_NDN_2_02	Indo-European	Indo-European · North Deccan (Non-Tribal 02) (IE_NDN_2_02)	0.135	25177.500000000004	1822.5000000000002
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	IE_NRP_2_01	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 01) (IE_NRP_2_01)	0.125	23437.5	1562.5
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	IE_NRP_2_02	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 02) (IE_NRP_2_02)	0.1906	34487.164	3632.836
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	IE_NRP_2_03	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 03) (IE_NRP_2_03)	0.1266	23717.243999999995	1602.7559999999996
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	IE_NRP_2_04	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 04) (IE_NRP_2_04)	0.1406	26143.163999999997	1976.8360000000002
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	IE_NRP_2_05	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 05) (IE_NRP_2_05)	0.1701	31126.599	2893.401
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	IE_NRP_2_06	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 06) (IE_NRP_2_06)	0.1335	24917.775	1782.2250000000001
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	IE_NRP_2_07	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 07) (IE_NRP_2_07)	0.1136	21429.504	1290.496
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	IE_NRP_2_08	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 08) (IE_NRP_2_08)	0.2436	42785.903999999995	5934.0960000000005
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	IE_NRP_2_09	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 09) (IE_NRP_2_09)	0.06886	13297.830040000003	474.16996000000006
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	IE_NRP_2_10	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 10) (IE_NRP_2_10)	0.1768	32234.176	3125.8240000000005
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	IE_NRP_2_11	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 11) (IE_NRP_2_11)	0.1392	25902.336	1937.6639999999998
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	IE_NRP_2_12	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 12) (IE_NRP_2_12)	0.1623	29825.871000000003	2634.129
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	IE_NRP_2_13	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 13) (IE_NRP_2_13)	0.1693	30993.750999999997	2866.2490000000003
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	IE_SCH_1_01	Indo-European	Indo-European · S. Central Highlands (Tribal 01) (IE_SCH_1_01)	0.1392	25902.336	1937.6639999999998
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	IE_WCP_2_01	Indo-European	Indo-European · W. Coastal Plains (Non-Tribal 01) (IE_WCP_2_01)	0.1441	26743.519	2076.481
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	IE_WCP_2_02	Indo-European	Indo-European · W. Coastal Plains (Non-Tribal 02) (IE_WCP_2_02)	0.09062	17302.801560000004	821.19844
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	IE_WCP_2_03	Indo-European	Indo-European · W. Coastal Plains (Non-Tribal 03) (IE_WCP_2_03)	0.09568	18220.533760000002	915.4662400000001
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	IE_WCP_2_04	Indo-European	Indo-European · W. Coastal Plains (Non-Tribal 04) (IE_WCP_2_04)	0.06071	11773.429590000002	368.57041000000004
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	IE_WCP_2_05	Indo-European	Indo-European · W. Coastal Plains (Non-Tribal 05) (IE_WCP_2_05)	0.1571	28951.958999999995	2468.0409999999997
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	IE_WHR_1_01	Indo-European	Indo-European · Western Himalayas (Tribal 01) (IE_WHR_1_01)	0.09333	17794.951109999998	871.0488899999999
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	IE_WHR_1_02	Indo-European	Indo-European · Western Himalayas (Tribal 02) (IE_WHR_1_02)	0.2463	43193.631	6066.369
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	IE_WHR_2_01	Indo-European	Indo-European · Western Himalayas (Non-Tribal 01) (IE_WHR_2_01)	0.1508	27885.935999999994	2274.0639999999994
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	IE_WHR_2_02	Indo-European	Indo-European · Western Himalayas (Non-Tribal 02) (IE_WHR_2_02)	0.1265	23699.774999999998	1600.225
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	IE_WHR_2_03	Indo-European	Indo-European · Western Himalayas (Non-Tribal 03) (IE_WHR_2_03)	0.1575	29019.375000000004	2480.625
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	IE_WHR_2_04	Indo-European	Indo-European · Western Himalayas (Non-Tribal 04) (IE_WHR_2_04)	0.1783	32480.911	3179.0889999999995
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	IE_WHR_2_05	Indo-European	Indo-European · Western Himalayas (Non-Tribal 05) (IE_WHR_2_05)	0.1715	31358.775000000005	2941.2250000000004
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	IE_WPL_1_01	Indo-European	Indo-European · Western Plains (Tribal 01) (IE_WPL_1_01)	0.1361	25367.679	1852.321
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	IE_WPL_2_01	Indo-European	Indo-European · Western Plains (Non-Tribal 01) (IE_WPL_2_01)	0.1062	20112.156	1127.844
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	IE_WPL_2_02	Indo-European	Indo-European · Western Plains (Non-Tribal 02) (IE_WPL_2_02)	0.09677	18417.55671	936.4432899999999
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	IE_WPL_2_03	Indo-European	Indo-European · Western Plains (Non-Tribal 03) (IE_WPL_2_03)	0.1212	22771.056	1468.944
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	TB_BPV_1_01	Tibeto-Burman	Tibeto-Burman · Brahmaputra Valley (Tribal 01) (TB_BPV_1_01)	0.02778	5478.827159999999	77.17284
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	TB_BPV_1_02	Tibeto-Burman	Tibeto-Burman · Brahmaputra Valley (Tribal 02) (TB_BPV_1_02)	0.08252	15823.04496	680.9550399999999
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	TB_NER_1_01	Tibeto-Burman	Tibeto-Burman · North Eastern Range (Tribal 01) (TB_NER_1_01)	0.0	0.0	0.0
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	TB_NER_2_01	Tibeto-Burman	Tibeto-Burman · North Eastern Range (Non-Tribal 01) (TB_NER_2_01)	0.06013	11664.43831	361.56169
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	TB_WHR_1_01	Tibeto-Burman	Tibeto-Burman · Western Himalayas (Tribal 01) (TB_WHR_1_01)	0.1053	19951.191000000003	1108.8090000000002
+GLP1R	rs6923761	target	p.Gly168Ser (incretin)	TB_WHR_1_02	Tibeto-Burman	Tibeto-Burman · Western Himalayas (Tribal 02) (TB_WHR_1_02)	0.02679	5286.22959	71.77041
+HSD17B13	rs72613567	target	Splice donor (MASLD)	CAO.frq	Isolate / Other	African-Origin Admixed Outgroup (CAO.frq)	0.05	9750.0	250.00000000000006
+HSD17B13	rs72613567	target	Splice donor (MASLD)	AA_EPL_1_01	Austroasiatic	Austroasiatic · Eastern Plateau (Tribal 01) (AA_EPL_1_01)	0.1833	33300.111	3359.889
+HSD17B13	rs72613567	target	Splice donor (MASLD)	AA_EPL_1_02	Austroasiatic	Austroasiatic · Eastern Plateau (Tribal 02) (AA_EPL_1_02)	0.2083	37321.111000000004	4338.889000000001
+HSD17B13	rs72613567	target	Splice donor (MASLD)	AA_EPL_1_03	Austroasiatic	Austroasiatic · Eastern Plateau (Tribal 03) (AA_EPL_1_03)	0.2337	41278.431	5461.5689999999995
+HSD17B13	rs72613567	target	Splice donor (MASLD)	AA_EPL_1_04	Austroasiatic	Austroasiatic · Eastern Plateau (Tribal 04) (AA_EPL_1_04)	0.2319	41002.238999999994	5377.7609999999995
+HSD17B13	rs72613567	target	Splice donor (MASLD)	AA_NDN_1_01	Austroasiatic	Austroasiatic · North Deccan (Tribal 01) (AA_NDN_1_01)	0.27	46710.0	7290.000000000001
+HSD17B13	rs72613567	target	Splice donor (MASLD)	AA_NER_1_01	Austroasiatic	Austroasiatic · North Eastern Range (Tribal 01) (AA_NER_1_01)	0.2808	48275.136000000006	7884.864
+HSD17B13	rs72613567	target	Splice donor (MASLD)	AA_SCH_1_01	Austroasiatic	Austroasiatic · S. Central Highlands (Tribal 01) (AA_SCH_1_01)	0.2923	49916.071	8543.929
+HSD17B13	rs72613567	target	Splice donor (MASLD)	DR_ECP_2_01	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 01) (DR_ECP_2_01)	0.1607	29557.551	2582.449
+HSD17B13	rs72613567	target	Splice donor (MASLD)	DR_ECP_2_02	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 02) (DR_ECP_2_02)	0.1189	22366.279000000002	1413.721
+HSD17B13	rs72613567	target	Splice donor (MASLD)	DR_ECP_2_03	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 03) (DR_ECP_2_03)	0.09797	18634.18791	959.81209
+HSD17B13	rs72613567	target	Splice donor (MASLD)	DR_ECP_2_04	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 04) (DR_ECP_2_04)	0.1331	24848.439	1771.561
+HSD17B13	rs72613567	target	Splice donor (MASLD)	DR_ECP_2_05	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 05) (DR_ECP_2_05)	0.1105	20878.975	1221.025
+HSD17B13	rs72613567	target	Splice donor (MASLD)	DR_ECP_2_06	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 06) (DR_ECP_2_06)	0.1485	27494.774999999998	2205.225
+HSD17B13	rs72613567	target	Splice donor (MASLD)	DR_ECP_2_07	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 07) (DR_ECP_2_07)	0.119	22383.9	1416.1
+HSD17B13	rs72613567	target	Splice donor (MASLD)	DR_ECP_2_08	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 08) (DR_ECP_2_08)	0.09722	18498.82716	945.17284
+HSD17B13	rs72613567	target	Splice donor (MASLD)	DR_EGH_1_01	Dravidian	Dravidian · Eastern Ghats (Tribal 01) (DR_EGH_1_01)	0.2794	48073.564	7806.435999999999
+HSD17B13	rs72613567	target	Splice donor (MASLD)	DR_EGH_2_01	Dravidian	Dravidian · Eastern Ghats (Non-Tribal 01) (DR_EGH_2_01)	0.08036	15426.227039999998	645.77296
+HSD17B13	rs72613567	target	Splice donor (MASLD)	DR_EPL_1_01	Dravidian	Dravidian · Eastern Plateau (Tribal 01) (DR_EPL_1_01)	0.1324	24727.024	1752.9759999999999
+HSD17B13	rs72613567	target	Splice donor (MASLD)	DR_EPL_1_02	Dravidian	Dravidian · Eastern Plateau (Tribal 02) (DR_EPL_1_02)	0.1646	30210.683999999997	2709.316
+HSD17B13	rs72613567	target	Splice donor (MASLD)	DR_EPL_1_03	Dravidian	Dravidian · Eastern Plateau (Tribal 03) (DR_EPL_1_03)	0.2342	41355.036	5484.964
+HSD17B13	rs72613567	target	Splice donor (MASLD)	DR_NGH_1_01	Dravidian	Dravidian · Nilgiri Hills (Tribal 01) (DR_NGH_1_01)	0.1216	22841.344	1478.6560000000002
+HSD17B13	rs72613567	target	Splice donor (MASLD)	DR_NGH_1_02	Dravidian	Dravidian · Nilgiri Hills (Tribal 02) (DR_NGH_1_02)	0.08784	16796.41344	771.58656
+HSD17B13	rs72613567	target	Splice donor (MASLD)	DR_SDN_2_01	Dravidian	Dravidian · South Deccan (Non-Tribal 01) (DR_SDN_2_01)	0.125	23437.5	1562.5
+HSD17B13	rs72613567	target	Splice donor (MASLD)	DR_SDN_2_02	Dravidian	Dravidian · South Deccan (Non-Tribal 02) (DR_SDN_2_02)	0.1242	23297.435999999998	1542.564
+HSD17B13	rs72613567	target	Splice donor (MASLD)	DR_SDN_2_03	Dravidian	Dravidian · South Deccan (Non-Tribal 03) (DR_SDN_2_03)	0.1525	28174.374999999996	2325.625
+HSD17B13	rs72613567	target	Splice donor (MASLD)	DR_WCP_2_01	Dravidian	Dravidian · W. Coastal Plains (Non-Tribal 01) (DR_WCP_2_01)	0.1327	24779.071	1760.9290000000003
+HSD17B13	rs72613567	target	Splice donor (MASLD)	DR_WCP_2_02	Dravidian	Dravidian · W. Coastal Plains (Non-Tribal 02) (DR_WCP_2_02)	0.1235	23174.775	1525.225
+HSD17B13	rs72613567	target	Splice donor (MASLD)	DR_WCP_2_03	Dravidian	Dravidian · W. Coastal Plains (Non-Tribal 03) (DR_WCP_2_03)	0.07229	13935.415589999997	522.5844099999999
+HSD17B13	rs72613567	target	Splice donor (MASLD)	DR_WGH_1_01	Dravidian	Dravidian · Western Ghats (Tribal 01) (DR_WGH_1_01)	0.3409	56558.71899999999	11621.280999999999
+HSD17B13	rs72613567	target	Splice donor (MASLD)	DR_WGH_1_02	Dravidian	Dravidian · Western Ghats (Tribal 02) (DR_WGH_1_02)	0.1149	21659.799000000003	1320.201
+HSD17B13	rs72613567	target	Splice donor (MASLD)	IE_BPV_2_01	Indo-European	Indo-European · Brahmaputra Valley (Non-Tribal 01) (IE_BPV_2_01)	0.3158	53187.036	9972.964000000002
+HSD17B13	rs72613567	target	Splice donor (MASLD)	IE_CHR_1_01	Indo-European	Indo-European · Central Himalayas (Tribal 01) (IE_CHR_1_01)	0.1415	26297.775	2002.2249999999995
+HSD17B13	rs72613567	target	Splice donor (MASLD)	IE_ECP_2_01	Indo-European	Indo-European · Eastern Coastal Plains (Non-Tribal 01) (IE_ECP_2_01)	0.2092	37463.536	4376.464
+HSD17B13	rs72613567	target	Splice donor (MASLD)	IE_ECP_2_02	Indo-European	Indo-European · Eastern Coastal Plains (Non-Tribal 02) (IE_ECP_2_02)	0.1466	27170.844	2149.1560000000004
+HSD17B13	rs72613567	target	Splice donor (MASLD)	IE_EPL_1_01	Indo-European	Indo-European · Eastern Plateau (Tribal 01) (IE_EPL_1_01)	0.3273	54747.471000000005	10712.528999999999
+HSD17B13	rs72613567	target	Splice donor (MASLD)	IE_EPL_2_01	Indo-European	Indo-European · Eastern Plateau (Non-Tribal 01) (IE_EPL_2_01)	0.2821	48461.958999999995	7958.041
+HSD17B13	rs72613567	target	Splice donor (MASLD)	IE_ERP_2_01	Indo-European	Indo-European · Eastern Riverine Plains (Non-Tribal 01) (IE_ERP_2_01)	0.1905	34470.975000000006	3629.025
+HSD17B13	rs72613567	target	Splice donor (MASLD)	IE_ERP_2_02	Indo-European	Indo-European · Eastern Riverine Plains (Non-Tribal 02) (IE_ERP_2_02)	0.1776	32365.823999999997	3154.1760000000004
+HSD17B13	rs72613567	target	Splice donor (MASLD)	IE_ERP_2_03	Indo-European	Indo-European · Eastern Riverine Plains (Non-Tribal 03) (IE_ERP_2_03)	0.2185	38925.774999999994	4774.225
+HSD17B13	rs72613567	target	Splice donor (MASLD)	IE_ERP_2_04	Indo-European	Indo-European · Eastern Riverine Plains (Non-Tribal 04) (IE_ERP_2_04)	0.2236	39720.304	4999.696
+HSD17B13	rs72613567	target	Splice donor (MASLD)	IE_NCH_1_01	Indo-European	Indo-European · N. Central Highlands (Tribal 01) (IE_NCH_1_01)	0.1776	32365.823999999997	3154.1760000000004
+HSD17B13	rs72613567	target	Splice donor (MASLD)	IE_NCH_1_02	Indo-European	Indo-European · N. Central Highlands (Tribal 02) (IE_NCH_1_02)	0.1343	25056.351	1803.6490000000001
+HSD17B13	rs72613567	target	Splice donor (MASLD)	IE_NCH_1_03	Indo-European	Indo-European · N. Central Highlands (Tribal 03) (IE_NCH_1_03)	0.1533	28309.911	2350.0889999999995
+HSD17B13	rs72613567	target	Splice donor (MASLD)	IE_NCH_2_01	Indo-European	Indo-European · N. Central Highlands (Non-Tribal 01) (IE_NCH_2_01)	0.2302	40740.796	5299.204
+HSD17B13	rs72613567	target	Splice donor (MASLD)	IE_NDN_2_01	Indo-European	Indo-European · North Deccan (Non-Tribal 01) (IE_NDN_2_01)	0.1821	33103.959	3316.041
+HSD17B13	rs72613567	target	Splice donor (MASLD)	IE_NDN_2_02	Indo-European	Indo-European · North Deccan (Non-Tribal 02) (IE_NDN_2_02)	0.1871	33919.359	3500.6409999999996
+HSD17B13	rs72613567	target	Splice donor (MASLD)	IE_NRP_2_01	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 01) (IE_NRP_2_01)	0.128	23961.600000000002	1638.3999999999999
+HSD17B13	rs72613567	target	Splice donor (MASLD)	IE_NRP_2_02	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 02) (IE_NRP_2_02)	0.1469	27222.039000000004	2157.9610000000002
+HSD17B13	rs72613567	target	Splice donor (MASLD)	IE_NRP_2_03	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 03) (IE_NRP_2_03)	0.2342	41355.036	5484.964
+HSD17B13	rs72613567	target	Splice donor (MASLD)	IE_NRP_2_04	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 04) (IE_NRP_2_04)	0.1312	24518.656000000003	1721.3440000000003
+HSD17B13	rs72613567	target	Splice donor (MASLD)	IE_NRP_2_05	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 05) (IE_NRP_2_05)	0.1599	29423.199	2556.8009999999995
+HSD17B13	rs72613567	target	Splice donor (MASLD)	IE_NRP_2_06	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 06) (IE_NRP_2_06)	0.1584	29170.944	2509.0560000000005
+HSD17B13	rs72613567	target	Splice donor (MASLD)	IE_NRP_2_07	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 07) (IE_NRP_2_07)	0.1721	31458.158999999996	2961.8410000000003
+HSD17B13	rs72613567	target	Splice donor (MASLD)	IE_NRP_2_08	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 08) (IE_NRP_2_08)	0.1752	31970.496	3069.504
+HSD17B13	rs72613567	target	Splice donor (MASLD)	IE_NRP_2_09	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 09) (IE_NRP_2_09)	0.1407	26160.351	1979.6489999999997
+HSD17B13	rs72613567	target	Splice donor (MASLD)	IE_NRP_2_10	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 10) (IE_NRP_2_10)	0.1768	32234.176	3125.8240000000005
+HSD17B13	rs72613567	target	Splice donor (MASLD)	IE_NRP_2_11	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 11) (IE_NRP_2_11)	0.1649	30260.798999999995	2719.2009999999996
+HSD17B13	rs72613567	target	Splice donor (MASLD)	IE_NRP_2_12	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 12) (IE_NRP_2_12)	0.1721	31458.158999999996	2961.8410000000003
+HSD17B13	rs72613567	target	Splice donor (MASLD)	IE_NRP_2_13	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 13) (IE_NRP_2_13)	0.1746	31871.484000000004	3048.516
+HSD17B13	rs72613567	target	Splice donor (MASLD)	IE_SCH_1_01	Indo-European	Indo-European · S. Central Highlands (Tribal 01) (IE_SCH_1_01)	0.1646	30210.683999999997	2709.316
+HSD17B13	rs72613567	target	Splice donor (MASLD)	IE_WCP_2_01	Indo-European	Indo-European · W. Coastal Plains (Non-Tribal 01) (IE_WCP_2_01)	0.1441	26743.519	2076.481
+HSD17B13	rs72613567	target	Splice donor (MASLD)	IE_WCP_2_02	Indo-European	Indo-European · W. Coastal Plains (Non-Tribal 02) (IE_WCP_2_02)	0.1312	24518.656000000003	1721.3440000000003
+HSD17B13	rs72613567	target	Splice donor (MASLD)	IE_WCP_2_03	Indo-European	Indo-European · W. Coastal Plains (Non-Tribal 03) (IE_WCP_2_03)	0.108	20433.600000000002	1166.3999999999999
+HSD17B13	rs72613567	target	Splice donor (MASLD)	IE_WCP_2_04	Indo-European	Indo-European · W. Coastal Plains (Non-Tribal 04) (IE_WCP_2_04)	0.1821	33103.959	3316.041
+HSD17B13	rs72613567	target	Splice donor (MASLD)	IE_WCP_2_05	Indo-European	Indo-European · W. Coastal Plains (Non-Tribal 05) (IE_WCP_2_05)	0.2429	42679.959	5900.041
+HSD17B13	rs72613567	target	Splice donor (MASLD)	IE_WHR_1_01	Indo-European	Indo-European · Western Himalayas (Tribal 01) (IE_WHR_1_01)	0.2297	40663.79099999999	5276.209
+HSD17B13	rs72613567	target	Splice donor (MASLD)	IE_WHR_1_02	Indo-European	Indo-European · Western Himalayas (Tribal 02) (IE_WHR_1_02)	0.2015	36239.775	4060.225000000001
+HSD17B13	rs72613567	target	Splice donor (MASLD)	IE_WHR_2_01	Indo-European	Indo-European · Western Himalayas (Non-Tribal 01) (IE_WHR_2_01)	0.1397	25988.391	1951.6089999999997
+HSD17B13	rs72613567	target	Splice donor (MASLD)	IE_WHR_2_02	Indo-European	Indo-European · Western Himalayas (Non-Tribal 02) (IE_WHR_2_02)	0.1636	30043.503999999997	2676.4959999999996
+HSD17B13	rs72613567	target	Splice donor (MASLD)	IE_WHR_2_03	Indo-European	Indo-European · Western Himalayas (Non-Tribal 03) (IE_WHR_2_03)	0.1712	31309.056	2930.9439999999995
+HSD17B13	rs72613567	target	Splice donor (MASLD)	IE_WHR_2_04	Indo-European	Indo-European · Western Himalayas (Non-Tribal 04) (IE_WHR_2_04)	0.1469	27222.039000000004	2157.9610000000002
+HSD17B13	rs72613567	target	Splice donor (MASLD)	IE_WHR_2_05	Indo-European	Indo-European · Western Himalayas (Non-Tribal 05) (IE_WHR_2_05)	0.1971	35535.159	3884.841
+HSD17B13	rs72613567	target	Splice donor (MASLD)	IE_WPL_1_01	Indo-European	Indo-European · Western Plains (Tribal 01) (IE_WPL_1_01)	0.1424	26452.224000000002	2027.7759999999998
+HSD17B13	rs72613567	target	Splice donor (MASLD)	IE_WPL_2_01	Indo-European	Indo-European · Western Plains (Non-Tribal 01) (IE_WPL_2_01)	0.1504	27817.984	2262.016
+HSD17B13	rs72613567	target	Splice donor (MASLD)	IE_WPL_2_02	Indo-European	Indo-European · Western Plains (Non-Tribal 02) (IE_WPL_2_02)	0.2419	42528.439	5851.561000000001
+HSD17B13	rs72613567	target	Splice donor (MASLD)	IE_WPL_2_03	Indo-European	Indo-European · Western Plains (Non-Tribal 03) (IE_WPL_2_03)	0.1465	27153.775	2146.225
+HSD17B13	rs72613567	target	Splice donor (MASLD)	TB_BPV_1_01	Tibeto-Burman	Tibeto-Burman · Brahmaputra Valley (Tribal 01) (TB_BPV_1_01)	0.3214	53950.204000000005	10329.796
+HSD17B13	rs72613567	target	Splice donor (MASLD)	TB_BPV_1_02	Tibeto-Burman	Tibeto-Burman · Brahmaputra Valley (Tribal 02) (TB_BPV_1_02)	0.3786	61386.20399999999	14333.795999999998
+HSD17B13	rs72613567	target	Splice donor (MASLD)	TB_NER_1_01	Tibeto-Burman	Tibeto-Burman · North Eastern Range (Tribal 01) (TB_NER_1_01)	0.3083	52155.111	9504.889000000001
+HSD17B13	rs72613567	target	Splice donor (MASLD)	TB_NER_2_01	Tibeto-Burman	Tibeto-Burman · North Eastern Range (Non-Tribal 01) (TB_NER_2_01)	0.2468	43268.975999999995	6091.023999999999
+HSD17B13	rs72613567	target	Splice donor (MASLD)	TB_WHR_1_01	Tibeto-Burman	Tibeto-Burman · Western Himalayas (Tribal 01) (TB_WHR_1_01)	0.1579	29086.759000000002	2493.2410000000004
+HSD17B13	rs72613567	target	Splice donor (MASLD)	TB_WHR_1_02	Tibeto-Burman	Tibeto-Burman · Western Himalayas (Tribal 02) (TB_WHR_1_02)	0.07143	13775.77551	510.2244899999999
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	CAO.frq	Isolate / Other	African-Origin Admixed Outgroup (CAO.frq)	0.22	39160.0	4840.0
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	AA_EPL_1_01	Austroasiatic	Austroasiatic · Eastern Plateau (Tribal 01) (AA_EPL_1_01)	0.2056	36892.863999999994	4227.136
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	AA_EPL_1_02	Austroasiatic	Austroasiatic · Eastern Plateau (Tribal 02) (AA_EPL_1_02)	0.175	31937.499999999996	3062.4999999999995
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	AA_EPL_1_03	Austroasiatic	Austroasiatic · Eastern Plateau (Tribal 03) (AA_EPL_1_03)	0.2065	37035.775	4264.224999999999
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	AA_EPL_1_04	Austroasiatic	Austroasiatic · Eastern Plateau (Tribal 04) (AA_EPL_1_04)	0.2108	37716.335999999996	4443.663999999999
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	AA_NDN_1_01	Austroasiatic	Austroasiatic · North Deccan (Tribal 01) (AA_NDN_1_01)	0.18	32760.0	3240.0
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	AA_NER_1_01	Austroasiatic	Austroasiatic · North Eastern Range (Tribal 01) (AA_NER_1_01)	0.3904	62838.784	15241.216000000002
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	AA_SCH_1_01	Austroasiatic	Austroasiatic · S. Central Highlands (Tribal 01) (AA_SCH_1_01)	0.2231	39642.639	4977.361
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	DR_ECP_2_01	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 01) (DR_ECP_2_01)	0.1964	35422.704	3857.296
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	DR_ECP_2_02	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 02) (DR_ECP_2_02)	0.314	52940.4	9859.6
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	DR_ECP_2_03	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 03) (DR_ECP_2_03)	0.2365	41706.775	5593.224999999999
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	DR_ECP_2_04	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 04) (DR_ECP_2_04)	0.1815	33005.775	3294.225
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	DR_ECP_2_05	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 05) (DR_ECP_2_05)	0.2791	48030.318999999996	7789.681000000001
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	DR_ECP_2_06	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 06) (DR_ECP_2_06)	0.1576	29036.224	2483.776
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	DR_ECP_2_07	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 07) (DR_ECP_2_07)	0.3175	53419.375	10080.625
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	DR_ECP_2_08	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 08) (DR_ECP_2_08)	0.2168	38659.776	4700.223999999999
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	DR_EGH_1_01	Dravidian	Dravidian · Eastern Ghats (Tribal 01) (DR_EGH_1_01)	0.1515	28004.774999999998	2295.225
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	DR_EGH_2_01	Dravidian	Dravidian · Eastern Ghats (Non-Tribal 01) (DR_EGH_2_01)	0.192	34713.600000000006	3686.4
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	DR_EPL_1_01	Dravidian	Dravidian · Eastern Plateau (Tribal 01) (DR_EPL_1_01)	0.2868	49134.57600000001	8225.424
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	DR_EPL_1_02	Dravidian	Dravidian · Eastern Plateau (Tribal 02) (DR_EPL_1_02)	0.2866	49106.044	8213.956000000002
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	DR_EPL_1_03	Dravidian	Dravidian · Eastern Plateau (Tribal 03) (DR_EPL_1_03)	0.1392	25902.336	1937.6639999999998
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	DR_NGH_1_01	Dravidian	Dravidian · Nilgiri Hills (Tribal 01) (DR_NGH_1_01)	0.1892	34260.335999999996	3579.6640000000007
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	DR_NGH_1_02	Dravidian	Dravidian · Nilgiri Hills (Tribal 02) (DR_NGH_1_02)	0.1554	28665.084000000003	2414.916
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	DR_SDN_2_01	Dravidian	Dravidian · South Deccan (Non-Tribal 01) (DR_SDN_2_01)	0.2656	46065.664	7054.336
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	DR_SDN_2_02	Dravidian	Dravidian · South Deccan (Non-Tribal 02) (DR_SDN_2_02)	0.2236	39720.304	4999.696
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	DR_SDN_2_03	Dravidian	Dravidian · South Deccan (Non-Tribal 03) (DR_SDN_2_03)	0.322	54031.6	10368.400000000001
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	DR_WCP_2_01	Dravidian	Dravidian · W. Coastal Plains (Non-Tribal 01) (DR_WCP_2_01)	0.2531	44214.039	6405.960999999999
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	DR_WCP_2_02	Dravidian	Dravidian · W. Coastal Plains (Non-Tribal 02) (DR_WCP_2_02)	0.2407	42346.350999999995	5793.649
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	DR_WCP_2_03	Dravidian	Dravidian · W. Coastal Plains (Non-Tribal 03) (DR_WCP_2_03)	0.2108	37716.335999999996	4443.663999999999
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	DR_WGH_1_01	Dravidian	Dravidian · Western Ghats (Tribal 01) (DR_WGH_1_01)	0.07955	15277.179749999998	632.82025
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	DR_WGH_1_02	Dravidian	Dravidian · Western Ghats (Tribal 02) (DR_WGH_1_02)	0.277	47727.1	7672.900000000002
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	IE_BPV_2_01	Indo-European	Indo-European · Brahmaputra Valley (Non-Tribal 01) (IE_BPV_2_01)	0.385	62177.5	14822.5
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	IE_CHR_1_01	Indo-European	Indo-European · Central Himalayas (Tribal 01) (IE_CHR_1_01)	0.3077	52072.070999999996	9467.928999999998
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	IE_ECP_2_01	Indo-European	Indo-European · Eastern Coastal Plains (Non-Tribal 01) (IE_ECP_2_01)	0.2624	45594.624	6885.376000000001
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	IE_ECP_2_02	Indo-European	Indo-European · Eastern Coastal Plains (Non-Tribal 02) (IE_ECP_2_02)	0.2861	49034.679000000004	8185.321000000001
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	IE_EPL_1_01	Indo-European	Indo-European · Eastern Plateau (Tribal 01) (IE_EPL_1_01)	0.2	36000.00000000001	4000.000000000001
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	IE_EPL_2_01	Indo-European	Indo-European · Eastern Plateau (Non-Tribal 01) (IE_EPL_2_01)	0.2724	47059.824	7420.1759999999995
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	IE_ERP_2_01	Indo-European	Indo-European · Eastern Riverine Plains (Non-Tribal 01) (IE_ERP_2_01)	0.2976	50663.42399999999	8856.575999999997
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	IE_ERP_2_02	Indo-European	Indo-European · Eastern Riverine Plains (Non-Tribal 02) (IE_ERP_2_02)	0.2213	39362.631	4897.369
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	IE_ERP_2_03	Indo-European	Indo-European · Eastern Riverine Plains (Non-Tribal 03) (IE_ERP_2_03)	0.2417	42498.111	5841.889
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	IE_ERP_2_04	Indo-European	Indo-European · Eastern Riverine Plains (Non-Tribal 04) (IE_ERP_2_04)	0.2174	38753.724	4726.276
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	IE_NCH_1_01	Indo-European	Indo-European · N. Central Highlands (Tribal 01) (IE_NCH_1_01)	0.1842	33447.036	3392.9640000000004
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	IE_NCH_1_02	Indo-European	Indo-European · N. Central Highlands (Tribal 02) (IE_NCH_1_02)	0.1343	25056.351	1803.6490000000001
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	IE_NCH_1_03	Indo-European	Indo-European · N. Central Highlands (Tribal 03) (IE_NCH_1_03)	0.2333	41217.111	5442.889
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	IE_NCH_2_01	Indo-European	Indo-European · N. Central Highlands (Non-Tribal 01) (IE_NCH_2_01)	0.2024	36383.424	4096.576
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	IE_NDN_2_01	Indo-European	Indo-European · North Deccan (Non-Tribal 01) (IE_NDN_2_01)	0.1994	35903.964	3976.0359999999996
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	IE_NDN_2_02	Indo-European	Indo-European · North Deccan (Non-Tribal 02) (IE_NDN_2_02)	0.2454	43057.884	6022.116
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	IE_NRP_2_01	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 01) (IE_NRP_2_01)	0.2439	42831.279	5948.7210000000005
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	IE_NRP_2_02	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 02) (IE_NRP_2_02)	0.1938	35004.155999999995	3755.844
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	IE_NRP_2_03	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 03) (IE_NRP_2_03)	0.2372	41813.616	5626.383999999999
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	IE_NRP_2_04	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 04) (IE_NRP_2_04)	0.1906	34487.164	3632.836
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	IE_NRP_2_05	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 05) (IE_NRP_2_05)	0.2721	47016.159	7403.841
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	IE_NRP_2_06	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 06) (IE_NRP_2_06)	0.2688	46534.656	7225.343999999999
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	IE_NRP_2_07	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 07) (IE_NRP_2_07)	0.1765	32184.774999999998	3115.2249999999995
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	IE_NRP_2_08	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 08) (IE_NRP_2_08)	0.2452	43027.696	6012.304
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	IE_NRP_2_09	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 09) (IE_NRP_2_09)	0.2844	48791.664000000004	8088.335999999998
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	IE_NRP_2_10	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 10) (IE_NRP_2_10)	0.2485	43524.775	6175.225
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	IE_NRP_2_11	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 11) (IE_NRP_2_11)	0.2397	42194.390999999996	5745.609
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	IE_NRP_2_12	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 12) (IE_NRP_2_12)	0.2208	39284.736000000004	4875.264
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	IE_NRP_2_13	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 13) (IE_NRP_2_13)	0.2725	47074.37500000001	7425.625000000001
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	IE_SCH_1_01	Indo-European	Indo-European · S. Central Highlands (Tribal 01) (IE_SCH_1_01)	0.2342	41355.036	5484.964
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	IE_WCP_2_01	Indo-European	Indo-European · W. Coastal Plains (Non-Tribal 01) (IE_WCP_2_01)	0.1441	26743.519	2076.481
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	IE_WCP_2_02	Indo-European	Indo-European · W. Coastal Plains (Non-Tribal 02) (IE_WCP_2_02)	0.1938	35004.155999999995	3755.844
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	IE_WCP_2_03	Indo-European	Indo-European · W. Coastal Plains (Non-Tribal 03) (IE_WCP_2_03)	0.2377	41889.87099999999	5650.129
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	IE_WCP_2_04	Indo-European	Indo-European · W. Coastal Plains (Non-Tribal 04) (IE_WCP_2_04)	0.3022	51307.51600000001	9132.484000000002
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	IE_WCP_2_05	Indo-European	Indo-European · W. Coastal Plains (Non-Tribal 05) (IE_WCP_2_05)	0.1857	33691.551	3448.449
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	IE_WHR_1_01	Indo-European	Indo-European · Western Himalayas (Tribal 01) (IE_WHR_1_01)	0.2733	47190.711	7469.289
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	IE_WHR_1_02	Indo-European	Indo-European · Western Himalayas (Tribal 02) (IE_WHR_1_02)	0.1493	27630.950999999997	2229.0489999999995
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	IE_WHR_2_01	Indo-European	Indo-European · Western Himalayas (Non-Tribal 01) (IE_WHR_2_01)	0.243	42695.100000000006	5904.9
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	IE_WHR_2_02	Indo-European	Indo-European · Western Himalayas (Non-Tribal 02) (IE_WHR_2_02)	0.1944	35100.864	3779.1359999999995
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	IE_WHR_2_03	Indo-European	Indo-European · Western Himalayas (Non-Tribal 03) (IE_WHR_2_03)	0.2466	43238.844	6081.156000000001
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	IE_WHR_2_04	Indo-European	Indo-European · Western Himalayas (Non-Tribal 04) (IE_WHR_2_04)	0.1958	35326.236	3833.764
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	IE_WHR_2_05	Indo-European	Indo-European · Western Himalayas (Non-Tribal 05) (IE_WHR_2_05)	0.2279	40386.159	5193.840999999999
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	IE_WPL_1_01	Indo-European	Indo-European · Western Plains (Tribal 01) (IE_WPL_1_01)	0.2611	45402.679	6817.321
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	IE_WPL_2_01	Indo-European	Indo-European · Western Plains (Non-Tribal 01) (IE_WPL_2_01)	0.2168	38659.776	4700.223999999999
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	IE_WPL_2_02	Indo-European	Indo-European · Western Plains (Non-Tribal 02) (IE_WPL_2_02)	0.2339	41309.079	5470.921
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	IE_WPL_2_03	Indo-European	Indo-European · Western Plains (Non-Tribal 03) (IE_WPL_2_03)	0.2296	40648.384	5271.616
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	TB_BPV_1_01	Tibeto-Burman	Tibeto-Burman · Brahmaputra Valley (Tribal 01) (TB_BPV_1_01)	0.3492	57645.93600000001	12194.064
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	TB_BPV_1_02	Tibeto-Burman	Tibeto-Burman · Brahmaputra Valley (Tribal 02) (TB_BPV_1_02)	0.2961	50452.47899999999	8767.520999999999
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	TB_NER_1_01	Tibeto-Burman	Tibeto-Burman · North Eastern Range (Tribal 01) (TB_NER_1_01)	0.4286	67350.204	18369.796
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	TB_NER_2_01	Tibeto-Burman	Tibeto-Burman · North Eastern Range (Non-Tribal 01) (TB_NER_2_01)	0.3987	63843.831	15896.168999999998
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	TB_WHR_1_01	Tibeto-Burman	Tibeto-Burman · Western Himalayas (Tribal 01) (TB_WHR_1_01)	0.5263	77560.83099999999	27699.169
+PNPLA3	rs738409	target	p.Ile148Met (MASLD)	TB_WHR_1_02	Tibeto-Burman	Tibeto-Burman · Western Himalayas (Tribal 02) (TB_WHR_1_02)	0.4464	69352.704	19927.296000000002
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	CAO.frq	Isolate / Other	African-Origin Admixed Outgroup (CAO.frq)	0.61	84790.0	37210.0
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	AA_EPL_1_01	Austroasiatic	Austroasiatic · Eastern Plateau (Tribal 01) (AA_EPL_1_01)	0.3944	63324.863999999994	15555.135999999997
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	AA_EPL_1_02	Austroasiatic	Austroasiatic · Eastern Plateau (Tribal 02) (AA_EPL_1_02)	0.275	47437.5	7562.500000000001
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	AA_EPL_1_03	Austroasiatic	Austroasiatic · Eastern Plateau (Tribal 03) (AA_EPL_1_03)	0.3478	57463.516	12096.484
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	AA_EPL_1_04	Austroasiatic	Austroasiatic · Eastern Plateau (Tribal 04) (AA_EPL_1_04)	0.3042	51586.236000000004	9253.764000000001
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	AA_NDN_1_01	Austroasiatic	Austroasiatic · North Deccan (Tribal 01) (AA_NDN_1_01)	0.31	52389.99999999999	9610.0
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	AA_NER_1_01	Austroasiatic	Austroasiatic · North Eastern Range (Tribal 01) (AA_NER_1_01)	0.3356	55857.263999999996	11262.736
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	AA_SCH_1_01	Austroasiatic	Austroasiatic · S. Central Highlands (Tribal 01) (AA_SCH_1_01)	0.3	51000.0	9000.0
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	DR_ECP_2_01	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 01) (DR_ECP_2_01)	0.4286	67350.204	18369.796
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	DR_ECP_2_02	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 02) (DR_ECP_2_02)	0.5670999999999999	81259.75899999999	32160.240999999995
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	DR_ECP_2_03	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 03) (DR_ECP_2_03)	0.5236000000000001	77304.30400000002	27415.696000000007
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	DR_ECP_2_04	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 04) (DR_ECP_2_04)	0.4556	70362.864	20757.136000000002
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	DR_ECP_2_05	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 05) (DR_ECP_2_05)	0.4244	66868.46399999999	18011.536
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	DR_ECP_2_06	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 06) (DR_ECP_2_06)	0.5303	77938.19099999999	28121.808999999997
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	DR_ECP_2_07	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 07) (DR_ECP_2_07)	0.5238	77323.356	27436.644000000004
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	DR_ECP_2_08	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 08) (DR_ECP_2_08)	0.4236	66776.304	17943.695999999996
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	DR_EGH_1_01	Dravidian	Dravidian · Eastern Ghats (Tribal 01) (DR_EGH_1_01)	0.4265	67109.775	18190.225
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	DR_EGH_2_01	Dravidian	Dravidian · Eastern Ghats (Non-Tribal 01) (DR_EGH_2_01)	0.4464	69352.704	19927.296000000002
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	DR_EPL_1_01	Dravidian	Dravidian · Eastern Plateau (Tribal 01) (DR_EPL_1_01)	0.3088	52224.256	9535.744000000002
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	DR_EPL_1_02	Dravidian	Dravidian · Eastern Plateau (Tribal 02) (DR_EPL_1_02)	0.2622	45565.115999999995	6874.883999999999
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	DR_EPL_1_03	Dravidian	Dravidian · Eastern Plateau (Tribal 03) (DR_EPL_1_03)	0.3228	54140.016	10419.983999999999
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	DR_NGH_1_01	Dravidian	Dravidian · Nilgiri Hills (Tribal 01) (DR_NGH_1_01)	0.5067999999999999	75675.37599999999	25684.62399999999
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	DR_NGH_1_02	Dravidian	Dravidian · Nilgiri Hills (Tribal 02) (DR_NGH_1_02)	0.3986	63831.804000000004	15888.196000000002
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	DR_SDN_2_01	Dravidian	Dravidian · South Deccan (Non-Tribal 01) (DR_SDN_2_01)	0.2656	46065.664	7054.336
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	DR_SDN_2_02	Dravidian	Dravidian · South Deccan (Non-Tribal 02) (DR_SDN_2_02)	0.5155000000000001	76525.975	26574.025000000005
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	DR_SDN_2_03	Dravidian	Dravidian · South Deccan (Non-Tribal 03) (DR_SDN_2_03)	0.4322	67760.31599999999	18679.683999999997
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	DR_WCP_2_01	Dravidian	Dravidian · W. Coastal Plains (Non-Tribal 01) (DR_WCP_2_01)	0.5062	75616.156	25623.843999999997
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	DR_WCP_2_02	Dravidian	Dravidian · W. Coastal Plains (Non-Tribal 02) (DR_WCP_2_02)	0.571	81595.9	32604.1
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	DR_WCP_2_03	Dravidian	Dravidian · W. Coastal Plains (Non-Tribal 03) (DR_WCP_2_03)	0.5422	79041.916	29398.084000000003
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	DR_WGH_1_01	Dravidian	Dravidian · Western Ghats (Tribal 01) (DR_WGH_1_01)	0.4432	68997.376	19642.623999999996
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	DR_WGH_1_02	Dravidian	Dravidian · Western Ghats (Tribal 02) (DR_WGH_1_02)	0.5676	81303.024	32216.976
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	IE_BPV_2_01	Indo-European	Indo-European · Brahmaputra Valley (Non-Tribal 01) (IE_BPV_2_01)	0.3274	54760.924	10719.076000000001
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	IE_CHR_1_01	Indo-European	Indo-European · Central Himalayas (Tribal 01) (IE_CHR_1_01)	0.1981	35695.639	3924.361
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	IE_ECP_2_01	Indo-European	Indo-European · Eastern Coastal Plains (Non-Tribal 01) (IE_ECP_2_01)	0.3582	58809.276	12830.724000000002
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	IE_ECP_2_02	Indo-European	Indo-European · Eastern Coastal Plains (Non-Tribal 02) (IE_ECP_2_02)	0.408	64953.6	16646.399999999998
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	IE_EPL_1_01	Indo-European	Indo-European · Eastern Plateau (Tribal 01) (IE_EPL_1_01)	0.3273	54747.471000000005	10712.528999999999
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	IE_EPL_2_01	Indo-European	Indo-European · Eastern Plateau (Non-Tribal 01) (IE_EPL_2_01)	0.2821	48461.958999999995	7958.041
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	IE_ERP_2_01	Indo-European	Indo-European · Eastern Riverine Plains (Non-Tribal 01) (IE_ERP_2_01)	0.4435	69030.775	19669.225000000002
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	IE_ERP_2_02	Indo-European	Indo-European · Eastern Riverine Plains (Non-Tribal 02) (IE_ERP_2_02)	0.4809	73053.519	23126.481
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	IE_ERP_2_03	Indo-European	Indo-European · Eastern Riverine Plains (Non-Tribal 03) (IE_ERP_2_03)	0.4834	73312.44399999999	23367.556
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	IE_ERP_2_04	Indo-European	Indo-European · Eastern Riverine Plains (Non-Tribal 04) (IE_ERP_2_04)	0.5	75000.0	25000.0
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	IE_NCH_1_01	Indo-European	Indo-European · N. Central Highlands (Tribal 01) (IE_NCH_1_01)	0.4474	69463.32400000001	20016.676000000003
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	IE_NCH_1_02	Indo-European	Indo-European · N. Central Highlands (Tribal 02) (IE_NCH_1_02)	0.4254	66983.48400000001	18096.516
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	IE_NCH_1_03	Indo-European	Indo-European · N. Central Highlands (Tribal 03) (IE_NCH_1_03)	0.42	66360.0	17639.999999999996
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	IE_NCH_2_01	Indo-European	Indo-European · N. Central Highlands (Non-Tribal 01) (IE_NCH_2_01)	0.4762	72563.35600000001	22676.644
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	IE_NDN_2_01	Indo-European	Indo-European · North Deccan (Non-Tribal 01) (IE_NDN_2_01)	0.5031	75309.039	25310.961
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	IE_NDN_2_02	Indo-European	Indo-European · North Deccan (Non-Tribal 02) (IE_NDN_2_02)	0.4663	71516.431	21743.569
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	IE_NRP_2_01	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 01) (IE_NRP_2_01)	0.4049	64585.598999999995	16394.400999999998
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	IE_NRP_2_02	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 02) (IE_NRP_2_02)	0.5031	75309.039	25310.961
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	IE_NRP_2_03	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 03) (IE_NRP_2_03)	0.4051	64609.399	16410.601000000002
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	IE_NRP_2_04	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 04) (IE_NRP_2_04)	0.4094	65119.164	16760.836
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	IE_NRP_2_05	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 05) (IE_NRP_2_05)	0.5238	77323.356	27436.644000000004
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	IE_NRP_2_06	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 06) (IE_NRP_2_06)	0.4938	74376.156	24383.844
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	IE_NRP_2_07	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 07) (IE_NRP_2_07)	0.3701	60322.599	13697.400999999998
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	IE_NRP_2_08	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 08) (IE_NRP_2_08)	0.4936	74355.904	24364.095999999998
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	IE_NRP_2_09	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 09) (IE_NRP_2_09)	0.4102	65213.596000000005	16826.404
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	IE_NRP_2_10	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 10) (IE_NRP_2_10)	0.4817	73136.511	23203.489
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	IE_NRP_2_11	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 11) (IE_NRP_2_11)	0.4716	72079.344	22240.656000000003
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	IE_NRP_2_12	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 12) (IE_NRP_2_12)	0.4318	67714.87600000002	18645.124000000003
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	IE_NRP_2_13	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 13) (IE_NRP_2_13)	0.4603	70872.391	21187.609
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	IE_SCH_1_01	Indo-European	Indo-European · S. Central Highlands (Tribal 01) (IE_SCH_1_01)	0.3924	63082.223999999995	15397.776000000002
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	IE_WCP_2_01	Indo-European	Indo-European · W. Coastal Plains (Non-Tribal 01) (IE_WCP_2_01)	0.4576	70580.224	20939.776
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	IE_WCP_2_02	Indo-European	Indo-European · W. Coastal Plains (Non-Tribal 02) (IE_WCP_2_02)	0.5031	75309.039	25310.961
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	IE_WCP_2_03	Indo-European	Indo-European · W. Coastal Plains (Non-Tribal 03) (IE_WCP_2_03)	0.6451	87404.59899999999	41615.401000000005
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	IE_WCP_2_04	Indo-European	Indo-European · W. Coastal Plains (Non-Tribal 04) (IE_WCP_2_04)	0.5071	75704.959	25715.041
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	IE_WCP_2_05	Indo-European	Indo-European · W. Coastal Plains (Non-Tribal 05) (IE_WCP_2_05)	0.4643	71302.551	21557.448999999997
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	IE_WHR_1_01	Indo-European	Indo-European · Western Himalayas (Tribal 01) (IE_WHR_1_01)	0.28	48160.0	7840.000000000001
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	IE_WHR_1_02	Indo-European	Indo-European · Western Himalayas (Tribal 02) (IE_WHR_1_02)	0.4478	69507.516	20052.483999999997
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	IE_WHR_2_01	Indo-European	Indo-European · Western Himalayas (Non-Tribal 01) (IE_WHR_2_01)	0.4246	66891.484	18028.515999999996
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	IE_WHR_2_02	Indo-European	Indo-European · Western Himalayas (Non-Tribal 02) (IE_WHR_2_02)	0.4722	72142.716	22297.284
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	IE_WHR_2_03	Indo-European	Indo-European · Western Himalayas (Non-Tribal 03) (IE_WHR_2_03)	0.5067999999999999	75675.37599999999	25684.62399999999
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	IE_WHR_2_04	Indo-European	Indo-European · Western Himalayas (Non-Tribal 04) (IE_WHR_2_04)	0.507	75695.1	25704.9
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	IE_WHR_2_05	Indo-European	Indo-European · Western Himalayas (Non-Tribal 05) (IE_WHR_2_05)	0.4781	72762.03900000002	22857.961000000003
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	IE_WPL_1_01	Indo-European	Indo-European · Western Plains (Tribal 01) (IE_WPL_1_01)	0.4873	73713.871	23746.129
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	IE_WPL_2_01	Indo-European	Indo-European · Western Plains (Non-Tribal 01) (IE_WPL_2_01)	0.4204	66406.38399999999	17673.616
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	IE_WPL_2_02	Indo-European	Indo-European · Western Plains (Non-Tribal 02) (IE_WPL_2_02)	0.3468	57332.976	12027.024
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	IE_WPL_2_03	Indo-European	Indo-European · Western Plains (Non-Tribal 03) (IE_WPL_2_03)	0.5303	77938.19099999999	28121.808999999997
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	TB_BPV_1_01	Tibeto-Burman	Tibeto-Burman · Brahmaputra Valley (Tribal 01) (TB_BPV_1_01)	0.3294	55029.564000000006	10850.436000000002
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	TB_BPV_1_02	Tibeto-Burman	Tibeto-Burman · Brahmaputra Valley (Tribal 02) (TB_BPV_1_02)	0.3107	52486.55100000001	9653.448999999999
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	TB_NER_1_01	Tibeto-Burman	Tibeto-Burman · North Eastern Range (Tribal 01) (TB_NER_1_01)	0.3346	55724.284	11195.716
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	TB_NER_2_01	Tibeto-Burman	Tibeto-Burman · North Eastern Range (Non-Tribal 01) (TB_NER_2_01)	0.3576	58732.224	12787.775999999998
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	TB_WHR_1_01	Tibeto-Burman	Tibeto-Burman · Western Himalayas (Tribal 01) (TB_WHR_1_01)	0.3289	54962.47900000001	10817.521000000002
+TMPRSS6	rs855791	ery	p.Val736Ala (HbA1c/iron)	TB_WHR_1_02	Tibeto-Burman	Tibeto-Burman · Western Himalayas (Tribal 02) (TB_WHR_1_02)	0.25	43750.0	6250.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	CAO.frq	Isolate / Other	African-Origin Admixed Outgroup (CAO.frq)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	AA_EPL_1_01	Austroasiatic	Austroasiatic · Eastern Plateau (Tribal 01) (AA_EPL_1_01)	0.005556	1108.1130864000002	3.0869136000000004
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	AA_EPL_1_02	Austroasiatic	Austroasiatic · Eastern Plateau (Tribal 02) (AA_EPL_1_02)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	AA_EPL_1_03	Austroasiatic	Austroasiatic · Eastern Plateau (Tribal 03) (AA_EPL_1_03)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	AA_EPL_1_04	Austroasiatic	Austroasiatic · Eastern Plateau (Tribal 04) (AA_EPL_1_04)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	AA_NDN_1_01	Austroasiatic	Austroasiatic · North Deccan (Tribal 01) (AA_NDN_1_01)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	AA_NER_1_01	Austroasiatic	Austroasiatic · North Eastern Range (Tribal 01) (AA_NER_1_01)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	AA_SCH_1_01	Austroasiatic	Austroasiatic · S. Central Highlands (Tribal 01) (AA_SCH_1_01)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	DR_ECP_2_01	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 01) (DR_ECP_2_01)	0.01786	3540.10204	31.897960000000005
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	DR_ECP_2_02	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 02) (DR_ECP_2_02)	0.003049	608.8703599	0.9296401000000001
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	DR_ECP_2_03	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 03) (DR_ECP_2_03)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	DR_ECP_2_04	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 04) (DR_ECP_2_04)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	DR_ECP_2_05	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 05) (DR_ECP_2_05)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	DR_ECP_2_06	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 06) (DR_ECP_2_06)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	DR_ECP_2_07	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 07) (DR_ECP_2_07)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	DR_ECP_2_08	Dravidian	Dravidian · Eastern Coastal Plains (Non-Tribal 08) (DR_ECP_2_08)	0.006944	1383.9780864	4.821913599999999
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	DR_EGH_1_01	Dravidian	Dravidian · Eastern Ghats (Tribal 01) (DR_EGH_1_01)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	DR_EGH_2_01	Dravidian	Dravidian · Eastern Ghats (Non-Tribal 01) (DR_EGH_2_01)	0.004464	890.8072704	1.9927296
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	DR_EPL_1_01	Dravidian	Dravidian · Eastern Plateau (Tribal 01) (DR_EPL_1_01)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	DR_EPL_1_02	Dravidian	Dravidian · Eastern Plateau (Tribal 02) (DR_EPL_1_02)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	DR_EPL_1_03	Dravidian	Dravidian · Eastern Plateau (Tribal 03) (DR_EPL_1_03)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	DR_NGH_1_01	Dravidian	Dravidian · Nilgiri Hills (Tribal 01) (DR_NGH_1_01)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	DR_NGH_1_02	Dravidian	Dravidian · Nilgiri Hills (Tribal 02) (DR_NGH_1_02)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	DR_SDN_2_01	Dravidian	Dravidian · South Deccan (Non-Tribal 01) (DR_SDN_2_01)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	DR_SDN_2_02	Dravidian	Dravidian · South Deccan (Non-Tribal 02) (DR_SDN_2_02)	0.003106	620.2352763999999	0.9647235999999998
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	DR_SDN_2_03	Dravidian	Dravidian · South Deccan (Non-Tribal 03) (DR_SDN_2_03)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	DR_WCP_2_01	Dravidian	Dravidian · W. Coastal Plains (Non-Tribal 01) (DR_WCP_2_01)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	DR_WCP_2_02	Dravidian	Dravidian · W. Coastal Plains (Non-Tribal 02) (DR_WCP_2_02)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	DR_WCP_2_03	Dravidian	Dravidian · W. Coastal Plains (Non-Tribal 03) (DR_WCP_2_03)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	DR_WGH_1_01	Dravidian	Dravidian · Western Ghats (Tribal 01) (DR_WGH_1_01)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	DR_WGH_1_02	Dravidian	Dravidian · Western Ghats (Tribal 02) (DR_WGH_1_02)	0.02027	4012.9127099999996	41.087289999999996
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	IE_BPV_2_01	Indo-European	Indo-European · Brahmaputra Valley (Non-Tribal 01) (IE_BPV_2_01)	0.004386	875.2763004	1.9236996000000002
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	IE_CHR_1_01	Indo-European	Indo-European · Central Himalayas (Tribal 01) (IE_CHR_1_01)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	IE_ECP_2_01	Indo-European	Indo-European · Eastern Coastal Plains (Non-Tribal 01) (IE_ECP_2_01)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	IE_ECP_2_02	Indo-European	Indo-European · Eastern Coastal Plains (Non-Tribal 02) (IE_ECP_2_02)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	IE_EPL_1_01	Indo-European	Indo-European · Eastern Plateau (Tribal 01) (IE_EPL_1_01)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	IE_EPL_2_01	Indo-European	Indo-European · Eastern Plateau (Non-Tribal 01) (IE_EPL_2_01)	0.009615	1913.7551775000002	9.2448225
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	IE_ERP_2_01	Indo-European	Indo-European · Eastern Riverine Plains (Non-Tribal 01) (IE_ERP_2_01)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	IE_ERP_2_02	Indo-European	Indo-European · Eastern Riverine Plains (Non-Tribal 02) (IE_ERP_2_02)	0.002732	545.6536176000001	0.7463824
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	IE_ERP_2_03	Indo-European	Indo-European · Eastern Riverine Plains (Non-Tribal 03) (IE_ERP_2_03)	0.003311	661.1037279000001	1.0962721000000002
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	IE_ERP_2_04	Indo-European	Indo-European · Eastern Riverine Plains (Non-Tribal 04) (IE_ERP_2_04)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	IE_NCH_1_01	Indo-European	Indo-European · N. Central Highlands (Tribal 01) (IE_NCH_1_01)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	IE_NCH_1_02	Indo-European	Indo-European · N. Central Highlands (Tribal 02) (IE_NCH_1_02)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	IE_NCH_1_03	Indo-European	Indo-European · N. Central Highlands (Tribal 03) (IE_NCH_1_03)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	IE_NCH_2_01	Indo-European	Indo-European · N. Central Highlands (Non-Tribal 01) (IE_NCH_2_01)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	IE_NDN_2_01	Indo-European	Indo-European · North Deccan (Non-Tribal 01) (IE_NDN_2_01)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	IE_NDN_2_02	Indo-European	Indo-European · North Deccan (Non-Tribal 02) (IE_NDN_2_02)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	IE_NRP_2_01	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 01) (IE_NRP_2_01)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	IE_NRP_2_02	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 02) (IE_NRP_2_02)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	IE_NRP_2_03	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 03) (IE_NRP_2_03)	0.003165	631.9982775	1.0017225
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	IE_NRP_2_04	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 04) (IE_NRP_2_04)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	IE_NRP_2_05	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 05) (IE_NRP_2_05)	0.006803	1355.9719191	4.6280809
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	IE_NRP_2_06	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 06) (IE_NRP_2_06)	0.003106	620.2352763999999	0.9647235999999998
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	IE_NRP_2_07	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 07) (IE_NRP_2_07)	0.003247	648.3456991	1.0543008999999999
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	IE_NRP_2_08	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 08) (IE_NRP_2_08)	0.009554	1901.6721084	9.1278916
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	IE_NRP_2_09	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 09) (IE_NRP_2_09)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	IE_NRP_2_10	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 10) (IE_NRP_2_10)	0.003049	608.8703599	0.9296401000000001
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	IE_NRP_2_11	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 11) (IE_NRP_2_11)	0.002577	514.7359071	0.6640929
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	IE_NRP_2_12	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 12) (IE_NRP_2_12)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	IE_NRP_2_13	Indo-European	Indo-European · N. Riverine Plains (Non-Tribal 13) (IE_NRP_2_13)	0.005291	1055.4005318999998	2.7994680999999995
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	IE_SCH_1_01	Indo-European	Indo-European · S. Central Highlands (Tribal 01) (IE_SCH_1_01)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	IE_WCP_2_01	Indo-European	Indo-European · W. Coastal Plains (Non-Tribal 01) (IE_WCP_2_01)	0.008475	1687.8174374999999	7.1825624999999995
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	IE_WCP_2_02	Indo-European	Indo-European · W. Coastal Plains (Non-Tribal 02) (IE_WCP_2_02)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	IE_WCP_2_03	Indo-European	Indo-European · W. Coastal Plains (Non-Tribal 03) (IE_WCP_2_03)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	IE_WCP_2_04	Indo-European	Indo-European · W. Coastal Plains (Non-Tribal 04) (IE_WCP_2_04)	0.003571	712.9247959	1.2752041
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	IE_WCP_2_05	Indo-European	Indo-European · W. Coastal Plains (Non-Tribal 05) (IE_WCP_2_05)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	IE_WHR_1_01	Indo-European	Indo-European · Western Himalayas (Tribal 01) (IE_WHR_1_01)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	IE_WHR_1_02	Indo-European	Indo-European · Western Himalayas (Tribal 02) (IE_WHR_1_02)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	IE_WHR_2_01	Indo-European	Indo-European · Western Himalayas (Non-Tribal 01) (IE_WHR_2_01)	0.002793	557.8199151	0.7800848999999999
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	IE_WHR_2_02	Indo-European	Indo-European · Western Himalayas (Non-Tribal 02) (IE_WHR_2_02)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	IE_WHR_2_03	Indo-European	Indo-European · Western Himalayas (Non-Tribal 03) (IE_WHR_2_03)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	IE_WHR_2_04	Indo-European	Indo-European · Western Himalayas (Non-Tribal 04) (IE_WHR_2_04)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	IE_WHR_2_05	Indo-European	Indo-European · Western Himalayas (Non-Tribal 05) (IE_WHR_2_05)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	IE_WPL_1_01	Indo-European	Indo-European · Western Plains (Tribal 01) (IE_WPL_1_01)	0.003165	631.9982775	1.0017225
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	IE_WPL_2_01	Indo-European	Indo-European · Western Plains (Non-Tribal 01) (IE_WPL_2_01)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	IE_WPL_2_02	Indo-European	Indo-European · Western Plains (Non-Tribal 02) (IE_WPL_2_02)	0.008065	1606.4955775	6.5044224999999996
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	IE_WPL_2_03	Indo-European	Indo-European · Western Plains (Non-Tribal 03) (IE_WPL_2_03)	0.005051	1007.6487399	2.5512601
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	TB_BPV_1_01	Tibeto-Burman	Tibeto-Burman · Brahmaputra Valley (Tribal 01) (TB_BPV_1_01)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	TB_BPV_1_02	Tibeto-Burman	Tibeto-Burman · Brahmaputra Valley (Tribal 02) (TB_BPV_1_02)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	TB_NER_1_01	Tibeto-Burman	Tibeto-Burman · North Eastern Range (Tribal 01) (TB_NER_1_01)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	TB_NER_2_01	Tibeto-Burman	Tibeto-Burman · North Eastern Range (Non-Tribal 01) (TB_NER_2_01)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	TB_WHR_1_01	Tibeto-Burman	Tibeto-Burman · Western Himalayas (Tribal 01) (TB_WHR_1_01)	0.0	0.0	0.0
+HFE	rs1800562	ery	p.Cys282Tyr (iron/HbA1c)	TB_WHR_1_02	Tibeto-Burman	Tibeto-Burman · Western Himalayas (Tribal 02) (TB_WHR_1_02)	0.0	0.0	0.0

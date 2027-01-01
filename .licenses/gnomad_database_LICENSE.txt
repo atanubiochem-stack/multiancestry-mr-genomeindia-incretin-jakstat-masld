@@ -1,0 +1,5 @@
+gnomAD Database Terms Notification
+Notified user to review terms at:
+- https://gnomad.broadinstitute.org/policies
+- https://gnomad.broadinstitute.org/data#api
+Timestamp: 2026-12-13T18:11:00+05:30

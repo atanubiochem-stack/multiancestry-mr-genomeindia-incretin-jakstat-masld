@@ -1,0 +1,52 @@
+{
+  "kriging_rss_1000g_eur": {
+    "GLP1R_FinnGenR13_T2D": {
+      "N": 292648,
+      "snps": 391,
+      "estimate_s_rss": 0.0018,
+      "max_z_std_diff": 6.01,
+      "median": 0.53
+    },
+    "IL6R_CAD_Aragam2022": {
+      "N": 613021,
+      "snps": 404,
+      "estimate_s_rss": 0.0485,
+      "max_z_std_diff": 11.37,
+      "rs4129267_z_std_diff": -1.22,
+      "rs2228145_z_std_diff": -1.29
+    },
+    "PNPLA3_FinnGenR13_MASLD": {
+      "N_eff": 16000,
+      "snps": 402,
+      "estimate_s_rss": 0.0937,
+      "max_z_std_diff": 5.56,
+      "rs3747207_z_std_diff": 1.66,
+      "rs738409_z_std_diff": 1.05
+    }
+  },
+  "slc5a2_4snp_hf_hermes": {
+    "all5_or": 1.658,
+    "all5_ci": [
+      1.157,
+      2.376
+    ],
+    "all5_p": 0.0059,
+    "pure4_or": 1.529,
+    "pure4_ci": [
+      0.898,
+      2.602
+    ],
+    "pure4_p": 0.1179
+  },
+  "slc5a2_wuttke_ckd_cismr_cml_snps": [
+    "rs8050500",
+    "rs45625038",
+    "rs1534506"
+  ],
+  "rare_plof_peak_ac_an": {
+    "GIPR_AA_NER_1_01": "15/146 (10.27%)",
+    "TMPRSS6_DR_EGH_1_01": "3/68 (4.41%)",
+    "TYK2_DR_ECP_2_05": "5/172 (2.91%)",
+    "HFE_DR_WGH_1_02": "3/148 (2.03%)"
+  }
+}

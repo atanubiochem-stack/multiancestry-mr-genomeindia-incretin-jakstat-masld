@@ -1,0 +1,5 @@
+Ensembl REST API Terms Notification
+Notified user to review terms at:
+- https://useast.ensembl.org/index.html
+- https://github.com/Ensembl/ensembl-rest/wiki
+Timestamp: 2026-12-13T18:11:00+05:30

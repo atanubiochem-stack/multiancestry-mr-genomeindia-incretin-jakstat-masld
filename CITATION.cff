@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this code or derived summary data, please cite it as below."
+title: "Multi-Ancestry Drug-Target Mendelian Randomisation and 83-Subpopulation GenomeIndia Translational Audit of Incretin, Hepatic, and Inflammatory Therapeutic Targets"
+version: "2.0.0"
+date-released: "2027-01-01"
+doi: "10.5281/zenodo.25404937"
+type: software
+authors:
+  - family-names: "Mondal"
+    given-names: "Soumyajit"
+    affiliation: "Department of Biochemistry, All India Institute of Medical Sciences (AIIMS) Kalyani, West Bengal, India"
+    orcid: "https://orcid.org/0009-0005-4416-0924"
+  - family-names: "Dutta"
+    given-names: "Atanu Kumar"
+    email: "atanu.biochem@aiimskalyani.edu.in"
+    affiliation: "Department of Biochemistry, All India Institute of Medical Sciences (AIIMS) Kalyani, West Bengal, India"
+    orcid: "https://orcid.org/0000-0002-8413-3454"
+license: MIT
+keywords:
+  - Mendelian Randomisation
+  - Drug-Target MR
+  - GLP1R
+  - GIPR
+  - SLC5A2
+  - IL6R
+  - TYK2
+  - JAK2
+  - HSD17B13
+  - PNPLA3
+  - MASLD
+  - GenomeIndia
+  - Wahlund effect
+repository-code: "https://github.com/atanubiochem-stack/multiancestry-mr-genomeindia-incretin-jakstat-masld"
